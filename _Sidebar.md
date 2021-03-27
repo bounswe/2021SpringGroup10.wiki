@@ -6,6 +6,7 @@
 * [Enes Aydoğduoğlu](https://github.com/bounswe/2021SpringGroup10/wiki/Enes-Aydoğduoğlu)
 * [M.Ekrem Gezgen](https://github.com/bounswe/2021SpringGroup10/wiki/M.Ekrem-Gezgen)
 * [Taha Kalkanlı](https://github.com/bounswe/2021SpringGroup10/wiki/Taha-Kalkanlı)
+* [Safa Burak Altunel](https://github.com/bounswe/2021SpringGroup10/wiki/Safa-Burak-Altunel)
 
 📝  Meeting Notes 📝  
 * [Meeting #1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%231)

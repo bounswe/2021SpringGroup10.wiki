@@ -7,7 +7,8 @@
 * [M.Ekrem Gezgen](https://github.com/bounswe/2021SpringGroup10/wiki/M.Ekrem-Gezgen)
 * [Taha Kalkanlı](https://github.com/bounswe/2021SpringGroup10/wiki/Taha-Kalkanlı)
 
-📝  Meeting Notes 📝 
+📝  Meeting Notes 📝  
+* [Meeting #1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%231)
 
 📚  **Researchs** 📚 
 

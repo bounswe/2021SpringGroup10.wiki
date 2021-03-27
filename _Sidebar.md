@@ -14,3 +14,4 @@
 📚  **Researchs**  
 
 * [Favorite Github Repositories](https://github.com/bounswe/2021SpringGroup10/wiki/GitHub-Repositories)
+* [Git Study Resources](https://github.com/bounswe/2021SpringGroup10/wiki/Git-Study)

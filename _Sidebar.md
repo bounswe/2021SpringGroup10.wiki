@@ -1,4 +1,4 @@
-🤝 **Group Members** 🤝 
+🤝 **Group Members**  
 
 * [Ekin Güngör](https://github.com/bounswe/2021SpringGroup10/wiki/Ekin-Güngör)
 * [Gülşah Çilingiroğlu](https://github.com/bounswe/2021SpringGroup10/wiki/Gülşah-Çilingiroğlu)
@@ -8,9 +8,9 @@
 * [Taha Kalkanlı](https://github.com/bounswe/2021SpringGroup10/wiki/Taha-Kalkanlı)
 * [Safa Burak Altunel](https://github.com/bounswe/2021SpringGroup10/wiki/Safa-Burak-Altunel)
 
-📝  Meeting Notes 📝  
+📝  Meeting Notes   
 * [Meeting #1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%231)
 
-📚  **Researchs** 📚 
+📚  **Researchs**  
 
 * [Favorite Github Repositories](https://github.com/bounswe/2021SpringGroup10/wiki/GitHub-Repositories)

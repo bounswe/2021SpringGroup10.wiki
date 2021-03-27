@@ -8,7 +8,7 @@
 * [Taha Kalkanlı](https://github.com/bounswe/2021SpringGroup10/wiki/Taha-Kalkanlı)
 
 📝  Meeting Notes 📝  
-* [Meeting #1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%231)
+* [Meeting #1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%231)
 
 📚  **Researchs** 📚 
 

@@ -2,7 +2,7 @@
 
 * [Ekin Güngör](https://github.com/bounswe/2021SpringGroup10/wiki/Ekin-Güngör)
 * [Gülşah Çilingiroğlu](https://github.com/bounswe/2021SpringGroup10/wiki/Gülşah-Çilingiroğlu)
-* [Onur Sefa Özçıbık](https://github.com/bounswe/2021SpringGroup10/wiki/Onur-Sefa)
+* [Onur Sefa Özçıbık](https://github.com/bounswe/2021SpringGroup10/wiki/Onur-Sefa-Özçıbık)
 * [Enes Aydoğduoğlu](https://github.com/bounswe/2021SpringGroup10/wiki/Enes-Aydoğduoğlu)
 * [M.Ekrem Gezgen](https://github.com/bounswe/2021SpringGroup10/wiki/M.Ekrem-Gezgen)
 * [Taha Kalkanlı](https://github.com/bounswe/2021SpringGroup10/wiki/Taha-Kalkanlı)

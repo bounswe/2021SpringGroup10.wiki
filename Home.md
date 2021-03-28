@@ -1,3 +1,15 @@
-Welcome to the 2021SpringGroup10 wiki!
+# Welcome to the 2021SpringGroup10 wiki!
 
+<img src="https://github.com/bounswe/2021SpringGroup10/blob/master/group10.jfif" width="500">
+
+## Group Members
+* [Berkay Demirtaş]()
+* [Ekin Güngör](https://github.com/bounswe/2021SpringGroup10/wiki/Ekin-Güngör)
+* [Enes Aydoğdu](https://github.com/bounswe/2021SpringGroup10/wiki/Enes-Aydoğduoğlu)
+* [Gülşah Çilingiroğlu](https://github.com/bounswe/2021SpringGroup10/wiki/Gülşah-Çilingiroğlu)
+* [M. Ekrem Gezgen](https://github.com/bounswe/2021SpringGroup10/wiki/M.Ekrem-Gezgen)
+* [Onur Sefa Özçıbık](https://github.com/bounswe/2021SpringGroup10/wiki/Onur-Sefa-Özçıbık)
+* [S. Gökberk Yılmaz]()
+* [Safa Burak Altunel](https://github.com/bounswe/2021SpringGroup10/wiki/Safa-Burak-Altunel)
+* [Taha Kalkanlı](https://github.com/bounswe/2021SpringGroup10/wiki/Taha-Kalkanlı)
 [GitHub Repositories](https://github.com/bounswe/2021SpringGroup10/wiki/GitHub-Repositories)

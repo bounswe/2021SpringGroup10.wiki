@@ -11,7 +11,9 @@
 * [Berkay Demirtaş](https://github.com/bounswe/2021SpringGroup10/wiki/Berkay-Demirta%C5%9F)
 
 📝  **Meeting Notes**   
-* [Meeting #1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%231)
+* Week 1
+  * [Meeting #1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%231)
+  * [Meeting #2 (28.03.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%232)
 
 📚  **Researchs**  
 

@@ -1,3 +1,3 @@
 | App | Why | When |
-| : ---:| --- | --- |
-| WP | to talk | every day|
+| :---: | --- | --- |
+| WP | to talk | every day |

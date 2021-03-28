@@ -1,4 +1,5 @@
-### 🤝 **Group Members**  
+### 🤝 **Group Members**
+# 
 * [Ekin Güngör](https://github.com/bounswe/2021SpringGroup10/wiki/Ekin-Güngör)
 * [Gülşah Çilingiroğlu](https://github.com/bounswe/2021SpringGroup10/wiki/Gülşah-Çilingiroğlu)
 * [Onur Sefa Özçıbık](https://github.com/bounswe/2021SpringGroup10/wiki/Onur-Sefa-Özçıbık)
@@ -10,15 +11,18 @@
 * [Berkay Demirtaş](https://github.com/bounswe/2021SpringGroup10/wiki/Berkay-Demirta%C5%9F)
 
 
-### 📝 **Meeting Notes**  
+### 📝 **Meeting Notes**
+# 
 * __Week 1__
   * [Meeting #1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%231)
   * [Meeting #2 (28.03.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%232)
 
 
-### 📚  **Researchs**  
+### 📚  **Researchs**
+# 
 * [Favorite Github Repositories](https://github.com/bounswe/2021SpringGroup10/wiki/GitHub-Repositories)
 * [Git Study Resources](https://github.com/bounswe/2021SpringGroup10/wiki/Git-Study)
 
-### 📞  **Communication Plan**  
+### 📞  **Communication Plan**
+# 
 * [Communication Plan](https://github.com/bounswe/2021SpringGroup10/wiki/Communication-Plan)

@@ -1,5 +1,5 @@
 Hi! 
-I'm Gülşah and I am a junior computer engineering student at Bogazici University.
+I am Gülşah and I am a junior computer engineering student at Bogazici University.
 
 You can contact me via:
 * cilingiroglugulsah@gmail.com

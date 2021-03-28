@@ -17,7 +17,7 @@
 * [Meeting 1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%231)
 
 ## Communication Plan
-You can address our communication from [here](https://github.com/bounswe/2021SpringGroup10.wiki.git)
+You can address our communication from [here](https://github.com/bounswe/2021SpringGroup10/wiki/Communication-Plan)
 
 ## Research Source
 [GitHub Repositories](https://github.com/bounswe/2021SpringGroup10/wiki/GitHub-Repositories)

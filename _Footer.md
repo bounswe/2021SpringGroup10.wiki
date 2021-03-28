@@ -9,3 +9,5 @@ This is an open-source machine learning library primarily for python, but also h
 [GitHub repo link](https://github.com/pytorch/pytorch?ref=hackernoon.com)
 
 [Official website](https://pytorch.org/)
+
+-Gökberk Yılmaz

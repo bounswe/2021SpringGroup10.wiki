@@ -8,3 +8,13 @@ React Native is a JavaScript framework for writing real, natively rendering mobi
 If you are interested in building a new technology, then you need to check this repository. It contains many tutorials on how to build a new technology from scratch. There's a tutorial for everyone from beginner to advanced. For example you can find a roadmap for implementing a tetris game or building your own operating system. If you want to contribute this repository, you can submit tutorials or help to review pending submissions.
 
 *Berkay Demirtaş*
+
+# [PyTorch](https://github.com/pytorch/pytorch?ref=hackernoon.com)
+
+This is an open-source machine learning library primarily for python, but also has an interface for C++. It is a very famous library that any course that is related to machine learning informs students that PyTorch will be used in that course's syllabus. So, learning how to use PyTorch is on my to-do-list.  It provides two main features: 
+* Tensor computing with strong acceleration via GPU
+* Deep neural networks built on a type-based automatic differentiation system
+
+[Official website](https://pytorch.org/)
+
+-Gökberk Yılmaz

@@ -9,7 +9,7 @@
 * [Gülşah Çilingiroğlu](https://github.com/bounswe/2021SpringGroup10/wiki/Gülşah-Çilingiroğlu)
 * [M. Ekrem Gezgen](https://github.com/bounswe/2021SpringGroup10/wiki/M.Ekrem-Gezgen)
 * [Onur Sefa Özçıbık](https://github.com/bounswe/2021SpringGroup10/wiki/Onur-Sefa-Özçıbık)
-* [S. Gökberk Yılmaz]()
+* [S. Gökberk Yılmaz](https://github.com/bounswe/2021SpringGroup10/wiki/S.-G%C3%B6kberk-Y%C4%B1lmaz)
 * [Safa Burak Altunel](https://github.com/bounswe/2021SpringGroup10/wiki/Safa-Burak-Altunel)
 * [Taha Kalkanlı](https://github.com/bounswe/2021SpringGroup10/wiki/Taha-Kalkanlı)
 

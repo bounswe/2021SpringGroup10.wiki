@@ -3,7 +3,7 @@
 <img src="https://github.com/bounswe/2021SpringGroup10/blob/master/group10.jfif" width="500">
 
 ## Group Members
-* [Berkay Demirtaş]()
+* [Berkay Demirtaş](https://github.com/bounswe/2021SpringGroup10/wiki/Berkay-Demirtaş)
 * [Ekin Güngör](https://github.com/bounswe/2021SpringGroup10/wiki/Ekin-Güngör)
 * [Enes Aydoğdu](https://github.com/bounswe/2021SpringGroup10/wiki/Enes-Aydoğduoğlu)
 * [Gülşah Çilingiroğlu](https://github.com/bounswe/2021SpringGroup10/wiki/Gülşah-Çilingiroğlu)

@@ -12,4 +12,12 @@
 * [S. Gökberk Yılmaz]()
 * [Safa Burak Altunel](https://github.com/bounswe/2021SpringGroup10/wiki/Safa-Burak-Altunel)
 * [Taha Kalkanlı](https://github.com/bounswe/2021SpringGroup10/wiki/Taha-Kalkanlı)
+
+## Meeting Notes
+* [Meeting 1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%231)
+
+## Communication Plan
+You can address our communication from [here]()
+
+## Research Source
 [GitHub Repositories](https://github.com/bounswe/2021SpringGroup10/wiki/GitHub-Repositories)

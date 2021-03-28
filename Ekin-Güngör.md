@@ -1,7 +1,7 @@
-I'm Ekin. I am a junior Computer Engineering and Mathematics student.
+Hi, I'm Ekin. I am a junior Computer Engineering and Mathematics student.
 
 Contact:
 
-ekinn.gngr@gmail.com
+* ekinn.gngr@gmail.com
 
-ekin.gungor@boun.edu.tr
+* ekin.gungor@boun.edu.tr

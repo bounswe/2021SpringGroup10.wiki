@@ -5,7 +5,7 @@
 ## Group Members
 * [Berkay Demirtaş](https://github.com/bounswe/2021SpringGroup10/wiki/Berkay-Demirtaş)
 * [Ekin Güngör](https://github.com/bounswe/2021SpringGroup10/wiki/Ekin-Güngör)
-* [Enes Aydoğdu](https://github.com/bounswe/2021SpringGroup10/wiki/Enes-Aydoğduoğlu)
+* [Enes Aydoğduoğlu](https://github.com/bounswe/2021SpringGroup10/wiki/Enes-Aydoğduoğlu)
 * [Gülşah Çilingiroğlu](https://github.com/bounswe/2021SpringGroup10/wiki/Gülşah-Çilingiroğlu)
 * [M. Ekrem Gezgen](https://github.com/bounswe/2021SpringGroup10/wiki/M.Ekrem-Gezgen)
 * [Onur Sefa Özçıbık](https://github.com/bounswe/2021SpringGroup10/wiki/Onur-Sefa-Özçıbık)

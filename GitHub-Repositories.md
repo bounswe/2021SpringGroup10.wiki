@@ -34,3 +34,9 @@ But it looks like the focus of the repo is on the image analogy part. So given a
 
 
 *Ekin Güngör*
+
+# [Scikit-Learn](https://github.com/scikit-learn/scikit-learn)
+
+Scikit-learn is a free machine learning module used with Python. It includes simple and efficient tools for predictive data analysis, could be a better choice for simpler data analysis tasks. It is built on NumPy, SciPy and matplotlib. The main reasons it is highly preferred and widely used are it covers most standard machine learning tasks, it is backed by an international online community support, and has proper API documentation. It provides features as regression, dimensionality reduction, preprocessing, classification, clustering and model selection.
+
+*Gülşah Çilingiroğlu*

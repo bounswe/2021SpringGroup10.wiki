@@ -19,3 +19,18 @@ This is an open-source machine learning library primarily for python, but also h
 * Deep neural networks built on a type-based automatic differentiation system
 
 *Gökberk Yılmaz*
+
+
+# [Neural-Dodle](https://github.com/PERCE-NEIGE/neural-doodle)
+
+This work is about meeting AI with "art". The success that Deep Neural Networks achieved in the area of vision, has been carried into the domain of art. This repository really makes you question after all, "what art really was?". With a well trained Deep Neural Network model,  based on the [Neural Patches](http://arxiv.org/abs/1601.04589) algorithm (Li, 2016), this repository allows you to create some "masterpieces", out of careless sketched doodles. This DNN model is capable of 3 things, namely: 
+* Image analogy
+* Style transfer 
+* Texture synthesis.
+
+But it looks like the focus of the repo is on the image analogy part. So given an annotation, (this is your sketched doodle and still requires some... human art?) model outputs a "painting like" image described by your annotation. I will soon try this repo and post some examples here, but till then, an example in the repo is below.
+
+![Example_1](https://github.com/PERCE-NEIGE/neural-doodle/blob/master/docs/Landscape_example.png)
+
+
+*Ekin Güngör*

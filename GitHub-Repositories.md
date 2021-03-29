@@ -21,7 +21,7 @@ This is an open-source machine learning library primarily for python, but also h
 *Gökberk Yılmaz*
 
 
-# [Neural-Dodle](https://github.com/PERCE-NEIGE/neural-doodle)
+# [Neural-Doodle](https://github.com/PERCE-NEIGE/neural-doodle)
 
 This work is about meeting AI with "art". The success that Deep Neural Networks achieved in the area of vision, has been carried into the domain of art. This repository really makes you question after all, "what art really was?". With a well trained Deep Neural Network model,  based on the [Neural Patches](http://arxiv.org/abs/1601.04589) algorithm (Li, 2016), this repository allows you to create some "masterpieces", out of careless sketched doodles. This DNN model is capable of 3 things, namely: 
 * Image analogy

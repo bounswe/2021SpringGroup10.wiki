@@ -6,7 +6,14 @@ Hi, I'm Ekin. I am a junior Computer Engineering and Mathematics Double Major st
 
 * AI Developer Intern for NLP at CBOT for 3 months.
 
-Contact:
-
+# Contact
 * ekinn.gngr@gmail.com
 * ekin.gungor@boun.edu.tr
+
+
+
+
+
+
+
+

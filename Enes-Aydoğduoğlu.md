@@ -18,6 +18,20 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 
 ## Week 1
 
+**Task:**
+
+* I introduced myself to my groupmates.
+* I've created my own wiki page and put my e-mail address.
+* To get an idea of how to organize our github repo, I looked at old groups' repositories and also other github repositories.
+
+---
+**Duration:** It took a few hours.This week we did not have a lot of workload. Together with my group members, we have outlined how we will communicate and continue our work. 
+
+---
+**Type of work:** Meeting and greeting, Learning about github and Research 
+
+---
+**Conclusion:** We did not have very difficult tasks this week. We handled our tasks easily. I and my group friends performed all the tasks in the "Infrastructure setup and research" file.
 
 ## Week 2
 

@@ -24,16 +24,16 @@
 ## M.Ekrem Gezgen
 
 * **Researching and Choosing Projects**
-  *I have read the projects and made some researches. We have met to discuss the projects which one we want to develop. Then we made a sorting then our communicator sent to TA.
+  * I have read the projects and made some researches. We have met to discuss the projects which one we want to develop. Then we made a sorting then our communicator sent to TA.
 
 * **Studying the Assigned Project**
-  *I have read all the descriptions of the project and made some researches on the internet and tried to find similar applications. I found 2 similar applications and i made some comparisons and i tried to imagine how can be the project.
+  * I have read all the descriptions of the project and made some researches on the internet and tried to find similar applications. I found 2 similar applications and i made some comparisons and i tried to imagine how can be the project.
 
 * **Attending the Group Meeting**
-  *We made a group meeting to figure out our project's requirements. We split to do requirements in a small group and i participated to system requirement elicitation.
+  * We made a group meeting to figure out our project's requirements. We split to do requirements in a small group and i participated to system requirement elicitation.
 
 * **Preparing the System Requirements**
-  *We are 3 members to decide the system requirements. We discussed and decided the system requirements. On the meeting one of us took notes and after the meeting he transcripted the system requirements.
+  * We are 3 members to decide the system requirements. We discussed and decided the system requirements. On the meeting one of us took notes and after the meeting he transcripted the system requirements.
 
 
 

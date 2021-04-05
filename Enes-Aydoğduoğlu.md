@@ -21,7 +21,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 **Task:**
 
 * I introduced myself to my groupmates.
-* I've created my own wiki page and put my e-mail address.
+* I've created [my own wiki page](https://github.com/bounswe/2021SpringGroup10/wiki/Enes-Aydo%C4%9Fduo%C4%9Flu) and put my e-mail address.
 * To get an idea of how to organize our github repo, I looked at old groups' repositories and also other github repositories.
 
 ---

@@ -1,15 +1,18 @@
-# About Me
+## :panda_face: About Me
 
 Hi, I'm Ekin. I am a junior Computer Engineering and Mathematics Double Major student in Boğaziçi University. I am interested in Cognitive Science, Machine Learning, Natural Language Processing and Computer Vision.
 
-# Experiences
+## :baby: Experiences
 
 * AI Developer Intern for NLP at CBOT for 3 months.
 
-# Contact
+## :phone: Contact
 * ekinn.gngr@gmail.com
 * ekin.gungor@boun.edu.tr
 
+## :factory_worker: Weekly Efforts
+
+* [Weekly Effort - Week 2](https://github.com/bounswe/2021SpringGroup10/wiki/Weekly-Effort---Week-2)
 
 
 

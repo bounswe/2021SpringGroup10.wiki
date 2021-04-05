@@ -1,6 +1,17 @@
-Hi! My name is Enes Aydoğduoğlu. I'm computer engineering student at Bogazici University. 
+# About Me
 
-Contact: 
+Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at Bogazici University. 
 
-* enes.aydogduoglu@boun.edu.tr
+# Skills
+
+* Java
+* C++
+* Python
+
+
+# Contact
+
+* [mail](mailto:enesaydogduoglu1999@gmail.com)
+* [mail](mailto:enes.aydogduoglu@boun.edu.tr)
+
 

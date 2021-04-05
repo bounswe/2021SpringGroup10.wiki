@@ -11,7 +11,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 
 # Contact
 
-* [mail](mailto:enesaydogduoglu1999@gmail.com)
-* [mail](mailto:enes.aydogduoglu@boun.edu.tr)
+* [gmail](mailto:enesaydogduoglu1999@gmail.com)
+* [boun-mail](mailto:enes.aydogduoglu@boun.edu.tr)
 
 

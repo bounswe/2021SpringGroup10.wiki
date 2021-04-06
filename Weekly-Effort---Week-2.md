@@ -9,9 +9,6 @@
 * **Prepared system requirements**
   * I read aloud the notes I've taken of the project description page. So together, we decided on the system requirements and I wrote them on paper. 
 
-* **Transcripted the requirements**
-  * After meeting session, I typed the transcripts of requirements we elicited during the meeting session.
-
 * **Studied Wikidata**
   * The project description was involving Wikidata. Since I didn't know what that is I studied Wikidata
 

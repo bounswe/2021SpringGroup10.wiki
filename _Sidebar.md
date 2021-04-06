@@ -25,3 +25,5 @@
 ## 📞  **Communication Plan** 
 * [Communication Plan](https://github.com/bounswe/2021SpringGroup10/wiki/Communication-Plan)
 
+## :brain: **Requirements**
+* [User Requirements](https://github.com/bounswe/2021SpringGroup10/wiki/User-Requirements)

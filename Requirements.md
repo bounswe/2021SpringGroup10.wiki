@@ -31,6 +31,7 @@
 * **Community Creator:** User who created a community. This user is able to modify his/her community and its members.
 * **Community Default:** Default post template of a community which community members can use in order to share information. Set by community creators.
 * **Community Member:** User who joined to a community to experience or joy. The user can reach to the content of the community.
+* **Content:** Anything published in a Community.
 * **Direct Message:** Communication style that allows two users to chat privately.
 * **Event:** A content which is an invitation and announcement for some activities.
 * **Field:** A single piece of information that is part of a post or a template.

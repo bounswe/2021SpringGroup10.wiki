@@ -29,13 +29,13 @@
 * **Community Admin:** Superior manager of a community. This person manages all the data of the community and the community members
 * **Community Creator:** User who created a community. This user is able to modify his/her community and its members.
 * **Community Default:** Default post template of a community which community members can use in order to share information. Set by community creators.
-* **Community Member:** User who joint to a community to experience or joy. The user can reach to the content of the community.
+* **Community Member:** User who joined to a community to experience or joy. The user can reach to the content of the community.
 * **Direct Message:** Communication style that allows two users to chat privately.
 * **Event:** A content which is an invitation and announcement for some activities.
 * **Field:** A single piece of information that is part of a post or a template.
 * **Follower:** A user who wants to see some other users content. To be a Follower, the user should be approved by the aimed user.
-* **Guest:** Person who is not registered to the application. This person still can use the application with some restrictions. 
-* **Manifesto:** Introduction text of a user or a community to give brief explanation about themselves to other users.
+* **Guest User:** Person who is not registered to the application. This person still can use the application with some restrictions. 
+* **Manifest:** Introduction text of a user or a community to give brief explanation about themselves to other users.
 * **Non-Follower:** A user who does not follow the specified user.
 * **Post:** A content which has predefined structures to bring out some experience a user acquired or cumulate some knowledge.
 * **Profile Page:** A personal page for every other user to show personal data to other users.
@@ -66,9 +66,9 @@
   * **1.1.4.1.1.** Registered users shall inherit the Guest users' requirements specified in requirement 1.1.3.
   * **1.1.4.1.2.** Registered users should be able to specify the level of privacy of their profiles.
   * **1.1.4.1.3.** Registered users shall be able to delete their profiles.
-  * **1.1.4.1.4.** Registered users shall be able to join public communities.
-  * **1.1.4.1.5.** Registered users shall be able to send request for joining private communities to the community admins.
-  * **1.1.4.1.6.** Registered users shall be able to leave communities that they have joined before.
+  * **1.1.4.1.4.** Registered users shall be able to subscribe to public communities.
+  * **1.1.4.1.5.** Registered users shall be able to send request for subscribing private communities to the community admins.
+  * **1.1.4.1.6.** Registered users shall be able to leave communities that they have subscribed before.
   * **1.1.4.1.7.** Registered users shall be able to send direct messages to the profiles they are following.
   * **1.1.4.1.8.** Registered users shall be able to send direct message request to the profiles they are not following.
   * **1.1.4.1.9.** Registered users shall be able to edit their profile page.

@@ -23,7 +23,8 @@
    * [2.4. Standards](#24-standards)
    * [2.5. Privacy](#25-privacy)
 
-# <a name="glossary"></a> Glossary
+# <a name="glossary"></a> Glossary  
+* **Accessible:** Community/Profile that appearing in search results.
 * **Admin:** The main rulers of the application. This position is only for application developer team.
 * **Community:** A platform with some ideology around particular subject. It is the main communication channel to share created purposeful content. 
 * **Community Admin:** Superior manager of a community. This person manages all the data of the community and the community members

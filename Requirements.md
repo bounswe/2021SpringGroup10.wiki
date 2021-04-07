@@ -43,7 +43,8 @@
 * **PSP (Purpose Spesific Post) Template:** Basic post template that could be configured to made a community default by creator for members to use. Provided by the system.
 * **Public Content:** Content which is visible to not only subscribers, but all users and guests.
 * **Subscription:** Action that a user can take. After the subscription, a user can reach all the content from subscribed community.
-* **User:** Person who registered to the application. This person can use all benefits of the application. For example he/she can create or join to a community while being able to keep contact with other users.
+* **User:** Person who registered to the application. This person can use all benefits of the application. For example he/she can create or join to a community while being able to keep contact with other users.  
+---
 # <a name="1-functional-requirements"></a> 1. Functional Requirements  
 ## <a name="11-user-requirements"></a> 1.1. User Requirements  
 ### <a name="111-sign-up"></a> 1.1.1. Sign Up  
@@ -75,12 +76,14 @@
   * **1.1.4.1.9.** Registered users shall be able to edit their profile page.
   * **1.1.4.1.10.** Registered users should be able to send invitations to their friends.
   * **1.1.4.1.11.** Registered users shall be able to reset their password. The resetting process starts with a verification e-mail.
+  * **1.1.4.1.12.** Registered users shall be able to report the content they find inappropriate or offensive.
 
 * <a name="1142-community-member"></a> **1.1.4.2. Community Member**  
   * **1.1.4.2.1.** Community members should be able to contribute to content in a Community within the predetermined ranges that Community Creator has ruled:
     * Creating Posts
     * Creating Events
     * Commenting
+    * Hitting the like button
     * Tagging a different Post
     * Tagging a different Community
     * Posting Questions

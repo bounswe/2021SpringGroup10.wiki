@@ -27,4 +27,5 @@
 
 ## :brain: **Requirements**
 * [User Requirements](https://github.com/bounswe/2021SpringGroup10/wiki/User-Requirements)
+* [Non-Functional Requirements](https://github.com/bounswe/2021SpringGroup10/wiki/Non-Functional-Requirements)
 * [Comparison with Related Software](https://github.com/bounswe/2021SpringGroup10/wiki/Comparison-with-related-software-systems)

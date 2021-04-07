@@ -14,10 +14,30 @@
 * [Taha Kalkanlı](https://github.com/bounswe/2021SpringGroup10/wiki/Taha-Kalkanlı)
 
 ## Meeting Notes
-* [Meeting 1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%231)
+<details>
+  <summary>Week 1</summary>
+
+  * [Meeting 1.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%231)
+  * [Meeting 1.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%232)
+</details>
+<details>
+  <summary>Week 2</summary>
+
+  * [Meeting 2.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%233)
+  * [Meeting 2.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%234)
+</details>
+<details>
+  <summary>Week 3</summary>
+
+  * [Meeting 3.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%235)
+</details>
 
 ## Communication Plan
 You can address our communication from [here](https://github.com/bounswe/2021SpringGroup10/wiki/Communication-Plan)
+
+## Requirements
+Functional and Non-Functional Requirements are [here](https://github.com/bounswe/2021SpringGroup10/wiki/Requirements) with the glossary part.
+Also, associated questions can be inspected from [here](https://github.com/bounswe/2021SpringGroup10/wiki/Questions).
 
 ## Research Source
 [GitHub Repositories](https://github.com/bounswe/2021SpringGroup10/wiki/GitHub-Repositories)

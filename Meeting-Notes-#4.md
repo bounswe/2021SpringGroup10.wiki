@@ -1,7 +1,7 @@
 # Meeting #4
 
 ## **Information**
-**Date:** 03.04.2021  
+**Date:** 04.04.2021  
 **Time:** 19:00  
 **Location:** Discord
 

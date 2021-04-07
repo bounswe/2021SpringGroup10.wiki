@@ -55,6 +55,7 @@
 ### <a name="112-sign-in"></a> 1.1.2. Sign In  
 * **1.1.2.1.** Registered users shall be able to sign in via username/password or e-mail/password.
 * **1.1.2.2.** Registered users who signed up by their Google account should be able to sign in via their Google account.
+* **1.1.2.3.** Registered users who signed in shall be able to sign out successfully.
 
 ### <a name="113-guest-users"></a> 1.1.3. Guest Users  
 * **1.1.3.1.** Guest users shall be able to search for **accessible** communities and profiles.

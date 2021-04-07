@@ -12,3 +12,45 @@ Hi, my name is Safa Burak Altunel. I am junior computer engineering student at B
 You can contact me via:
 * [mail](mailto:altunelburak17@gmail.com)
 * [linkedin](https://www.linkedin.com/in/safa-burak-altunel-8b12ba17a/)
+
+## Weekly Efforts  
+<details>
+<summary>Week 1</summary>
+
+**Task:** Taking the meeting notes.
+
+* This was my main task for this week. From now on I will take the meeting notes for all meetings. I took the main notes during the first meeting, enhanced the style of the notes by converting it into wiki format and posted it into the github repository. 
+* I also edited the sidebar of the wiki page. Put some emojis to look better and organized.  
+* Created two new wiki pages. The first one is for [favorite GitHub repositories](https://github.com/bounswe/2021SpringGroup10/wiki/GitHub-Repositories) and the second one is for [git study resources](https://github.com/bounswe/2021SpringGroup10/wiki/Git-Study). I posted [my favorite repository](https://reactnative.dev/) and a small interactive [git course](https://gitimmersion.com/) for studying git. I put the links of the pages under the Resources subheading at the sidebar of the wiki. 
+* I've created my own wiki page and put my contact information.
+* I've posted an [issue](https://github.com/bounswe/2021SpringGroup10/issues/6) in order to inform the group members that they can post their resources for studying git. I've created this issue in case some of them might not notice the wiki page for sharing resources.
+
+**Duration:** 1 day. This week's task was pretty easy so I've looked for some other enhancements and updated the sidebar although it was not my task. We did not give this task to any member of the group. Actually I did not know this sidebar feature of the wiki page until I researched other github repositories, so this task did not come to my mind during the meeting that we shared tasks.
+
+
+**Type of work:** Organizing and enhancement.  
+I've organized the meeting notes and enhanced the style of the sidebar of the wiki page.
+
+
+**Conclusion:** Since this is the first week I think we are at the point where we should be. We've fulfilled all the tasks mentioned in the Infrastructure setup and research document.
+</details>
+
+---
+
+<details>
+<summary>Week 2</summary>
+
+**Task:**
+* The main task of the week was deciding on the project and discussing the requirements of the project.
+* I've created a poll for deciding on the project and opened issue for every team member in order to make sure that they have voted on the poll.
+* I've taken 3 meeting notes and published on the wiki page.
+* I've discussed the user requirements with Onur Sefa Özçıbık and Enes Aydoğduoğlu.
+* I've created the Requirements page, added inline links to the each heading.
+* Onur Sefa published a summary of user requirements. I took that summary, added more description, enumerated in a consistent way, published in the Requirements page.
+* I've added some words and their definitions to the glossary.
+* I've added a question to the questions page.
+* I've created issues for adding the system and nonfunctional requirements to the Requirements page and assigned the issues to the responsible team members.
+
+**Duration:**
+* Discussions on the requirements took approximately 2 hours. I've spent 1 hour to document the meeting notes. I've also spent 1 hour for creating seperate issues for all team members for voting on the poll. Checkboxes was way too practical. Creating the Requirements page, adding inline links, styling and adding the user requirements took 4-5 hours. It seems like an easy job but concentrating on details taking unexpectedly long time.
+</details>

@@ -35,7 +35,6 @@ I've organized the meeting notes and enhanced the style of the sidebar of the wi
 **Conclusion:** Since this is the first week I think we are at the point where we should be. We've fulfilled all the tasks mentioned in the Infrastructure setup and research document.
 </details>
 
----
 
 <details>
 <summary>Week 2</summary>

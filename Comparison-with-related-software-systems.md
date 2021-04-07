@@ -3,7 +3,7 @@
 | -------- | -------------- |
 | Recommendation of content and persons of interests: Instagram Explore | Lack of communities |
 | Direct messages | Instagram is about sharing the moment rather than the experience |
-| Posts | No discussions |
+| Feed | No discussions |
 | | no Q&A feature |
 
 ## **Reddit**

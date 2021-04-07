@@ -46,11 +46,11 @@
 # <a name="1-functional-requirements"></a> 1. Functional Requirements  
 ## <a name="11-user-requirements"></a> 1.1. User Requirements  
 ### <a name="111-sign-up"></a> 1.1.1. Sign Up  
-* **1.1.1.1.** Users shall be able to start the sign up process by providing an e-mail and password.
+* **1.1.1.1.** Users shall be able to start the sign up process by providing an e-mail and password. The e-mail shall be unique.
 * **1.1.1.2.** Users should be able to start the sign up process by using their Google accounts.
 * **1.1.1.3.** Users who initiated the sign up process shall be able to receive a verification e-mail.
 * **1.1.1.4.** Users who used Google account for sign up should be able to skip the verification step.
-* **1.1.1.5.** Users who verified their e-mail address shall select a user name for their profile to complete the sign up process.
+* **1.1.1.5.** Users who verified their e-mail address shall select a user name for their profile to complete the sign up process. User name shall be unique.
 
 ### <a name="112-sign-in"></a> 1.1.2. Sign In  
 * **1.1.2.1.** Registered users shall be able to sign in via username/password or e-mail/password.
@@ -73,6 +73,7 @@
   * **1.1.4.1.8.** Registered users shall be able to send direct message request to the profiles they are not following.
   * **1.1.4.1.9.** Registered users shall be able to edit their profile page.
   * **1.1.4.1.10.** Registered users should be able to send invitations to their friends.
+  * **1.1.4.1.11.** Registered users shall be able to reset their password. The resetting process starts with a verification e-mail.
 
 * <a name="1142-community-member"></a> **1.1.4.2. Community Member**  
   * **1.1.4.2.1.** Community members should be able to contribute to content in a Community within the predetermined ranges that Community Creator has ruled:

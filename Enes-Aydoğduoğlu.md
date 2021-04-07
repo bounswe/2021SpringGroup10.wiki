@@ -37,6 +37,9 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 
 **Task:**
 
+* I read the project descriptions and participated in the group voting. As a group, we discussed and determined the project that we prefer. The communicator sent this to the TA.
+* Before the group meeting, I took a look at the requirements analyses of the old groups to understand format.
+* 
 
 ---
 **Issues:**

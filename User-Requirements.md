@@ -58,5 +58,5 @@
  7. Creation of Posts and Events
  8. Manipulation of Posts
  9. Publishing Community Manifesto
- 10. Declaration of Posts and Events
+ 10. Declaration of Types of new Posts and Events
  11. Closing the Community

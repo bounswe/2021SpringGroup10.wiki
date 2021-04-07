@@ -17,6 +17,8 @@
 * __Week 2__
   * [Meeting #3 (30.03.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%233)
   * [Meeting #4 (04.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%234)
+* __Week 3__
+  * [Meeting #5 (07.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%235)
 
 
 ## 📚  **Researchs** 

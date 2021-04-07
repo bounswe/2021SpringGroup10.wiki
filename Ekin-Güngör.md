@@ -4,7 +4,7 @@ Hi, I'm Ekin. I am a junior Computer Engineering and Mathematics Double Major st
 
 ## :baby: Experiences
 
-* AI Developer Intern for NLP at CBOT for 3 months.
+* AI Developer Intern for NLP purposes at CBOT for 3 months.
 
 ## :phone: Contact
 * ekinn.gngr@gmail.com

@@ -37,7 +37,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 
 
 <details>
-<summary>Week 2 (30.03.2021-06.04.2021)</summary>
+<summary>Week 2 (30.03.2021-05.04.2021)</summary>
 
 
 **Task:**
@@ -63,4 +63,27 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 **Conclusion:** We've determined the project we wanted to do and made a preliminary study about the project.
 </details>
 
+<details>
+<summary>Week 3(06.04.2021-12.04.2021)</summary>
+
+**Task:**
+
+
+
+---
+ **Duration:** 
+
+---
+
+**Issues:**
+* 
+* 
+---
+
+
+**Type of work:** 
+
+---
+**Conclusion:**
+</details>
 

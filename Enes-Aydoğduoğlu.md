@@ -47,7 +47,8 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 * We divided into 3 groups. I, Safa Burak and Onur Sefa were responsible for user requirements. We identified user requirements to share with our group mates.
 
 ---
-**Duration:** 4 hours(group meetings included)
+ **Duration:** 4 hours(group meetings included)
+
 ---
 
 **Issues:**

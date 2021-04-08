@@ -9,3 +9,6 @@ Should the users who invited friends to the app gain any advantages?
 8. What does discussion specifically mean? Is it similar to comments section of other platforms?
 9. What does the term “privacy information of the users” cover?
 10. Will there be only one feed? Can feed be filtered according to the choice of user?
+11. How many simultaneous users should the platform support ?
+12. How many requests shall be responded in a second ?
+13. What should be the maximum response time to a request ?

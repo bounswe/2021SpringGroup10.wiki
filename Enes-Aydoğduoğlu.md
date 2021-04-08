@@ -51,7 +51,6 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 * [Issue1](https://github.com/bounswe/2021SpringGroup10/issues/22)
 * [Issue2](https://github.com/bounswe/2021SpringGroup10/issues/23)
 ---
-
 **Duration:** 4 hours(group meetings included)
 ---
 

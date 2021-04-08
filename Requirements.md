@@ -111,23 +111,23 @@
 * **1.2.1.1.** System shall be able to recommend content and persons of interest.
 
 ### <a name="122-notification"></a> 1.2.2. Notification
-* **1.2.2.1** Users subscribe to the post shall be notified with the developments on that post.
-* **1.2.2.2** App should provide notifications to the notification center of the mobile device.
+* **1.2.2.1.** Users subscribe to the post shall be notified with the developments on that post.
+* **1.2.2.2.** App should provide notifications to the notification center of the mobile device.
 
 ### <a name="123-authorization"></a> 1.2.3. Authorization
-* **1.2.3.1** Users who accept the invitations shall re-authorized.
-* **1.2.3.2** Users removed from the community will be re-authorized according to the communities privacy options.
-* **1.2.3.3** According to the community privacy options users having the right to see the posts shall be authorized accordingly.
+* **1.2.3.1.** Users who accept the invitations shall re-authorized.
+* **1.2.3.2.** Users removed from the community will be re-authorized according to the communities privacy options.
+* **1.2.3.3.** According to the community privacy options users having the right to see the posts shall be authorized accordingly.
 
 ### <a name="124-community"></a> 1.2.4. Community
-* **1.2.4.1** Posts, shared by authorized members shall be displayed on the community timeline.
-* **1.2.4.2** Users shall be authorized according to the community creators decisions.
-* **1.2.4.3** Posts shall have comment section.
-* **1.2.4.4** Post histories of communities will be stored.
+* **1.2.4.1.** Posts, shared by authorized members shall be displayed on the community timeline.
+* **1.2.4.2.** Users shall be authorized according to the community creators decisions.
+* **1.2.4.3.** Posts shall have comment section.
+* **1.2.4.4.** Post histories of communities will be stored.
 
 ### <a name="125-searching-filtering"></a> 1.2.5. Searching/Filtering
-* **1.2.5.1** Upon searching related people and posts shall be indexed.
+* **1.2.5.1.** Upon searching related people and posts shall be indexed.
 
 ### <a name="126-home-page"></a> 1.2.6. Home Page
-* **1.2.6.1** System shall provide search bar, tabs and community posts.
-* **1.2.6.2** System should provide community posts that users are registered.
+* **1.2.6.1.** System shall provide search bar, tabs and community posts.
+* **1.2.6.2.** System should provide community posts that users are registered.

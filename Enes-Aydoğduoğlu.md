@@ -64,7 +64,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 </details>
 
 <details>
-<summary>Week 3(06.04.2021-12.04.2021)</summary>
+<summary>Week 3 (06.04.2021-12.04.2021)</summary>
 
 **Task:**
 

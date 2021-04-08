@@ -76,8 +76,8 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 ---
 
 **Issues:**
-* 
-* 
+* [Issue1](https://github.com/bounswe/2021SpringGroup10/issues/30)
+* [Issue2](https://github.com/bounswe/2021SpringGroup10/issues/31)
 ---
 
 

@@ -16,11 +16,12 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 
 # Time Tracking
 
-## Week 1
+<details>
+<summary>Week 1</summary>
 
 **Task:**
 
-* I introduced myself to my groupmates.
+* I introduced myself to my group mates.
 * I've created [my own wiki page](https://github.com/bounswe/2021SpringGroup10/wiki/Enes-Aydo%C4%9Fduo%C4%9Flu) and put my e-mail address.
 * To get an idea of how to organize our github repo, I looked at old groups' repositories and also other github repositories.
 
@@ -32,14 +33,18 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 
 ---
 **Conclusion:** We did not have very difficult tasks this week. We handled our tasks easily. I and my group friends performed all the tasks in the "Infrastructure setup and research" file.
+</details>
 
-## Week 2
+
+<details>
+<summary>Week 2</summary>
+
 
 **Task:**
 
 * I read the project descriptions and participated in the group voting. As a group, we discussed and determined the project that we prefer. The communicator sent this to the TA.
 * Before the group meeting, I took a look at the requirements analyses of the old groups to understand format.
-* 
+* We divided into 3 groups. I, Safa Burak and Onur Sefa were responsible for user requirements. We identified user requirements to share with our group mates.
 
 ---
 **Issues:**
@@ -48,13 +53,13 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 ---
 
 **Duration:**  
-
+4 hours(group meetings included)
 ---
 
 **Type of work:**  Research, Discussion, Deciding
 
 ---
-**Conclusion:** 
-
+**Conclusion:** We've determined the project we wanted to do and made a preliminary study about the project.
+</details>
 
 

@@ -131,3 +131,28 @@
 ### <a name="126-home-page"></a> 1.2.6. Home Page
 * **1.2.6.1.** System shall provide search bar, tabs and community posts.
 * **1.2.6.2.** System should provide community posts that users are registered.
+
+
+# <a name="2-non-functional-requirements"></a> 1. Non-Functional Requirements  
+## <a name="21-security"></a> 2.1. Security
+* **2.1.1** User passwords and messages shall be encrypted or hashed
+* **2.1.2** The system shall use https Protocol
+* **2.1.3** Registration shall require either mobile or mail activation to avoid fake accounts and trolls
+
+### <a name="22-performance"></a> 2.2. Performance
+* **2.2.1.** ## users shall be supported
+* **2.2.2.** ## requests shall be responded
+* **2.2.3.** ## shall be the maximum response time
+
+### <a name="23-availability"></a> 2.3. Availability
+The product shall work as both:
+* Web application
+* Android app
+
+### <a name="24-standarts"></a> 2.4. Standarts
+* **2.4.1.** The system shall use the W3C activity stream standard 2.0 to implement subscriptions and notifications
+* **2.4.2.** The semantics tagging shall be supported by wikidata.org
+
+### <a name="25-privacy"></a> 2.5. Privacy
+* **2.5.1.** User data shall be protected with compliance to KVKK
+* **2.5.2.** Users shall accept privacy policy and user terms before they start using the product

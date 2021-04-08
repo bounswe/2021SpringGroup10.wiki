@@ -5,3 +5,7 @@ Should the users who invited friends to the app gain any advantages?
 4. Is the group mentioned in the project description the community? Will there be separate groups within the community?
 5. How should the separation between community admin and community creator be?
 6. What should be displayed on the profile page?
+7. What does tagged in the post mean?
+8. What does discussion specifically mean? Is it similar to comments section of other platforms?
+9. What does the term “privacy information of the users” cover?
+10. Will there be only one feed? Can feed be filtered according to the choice of user?

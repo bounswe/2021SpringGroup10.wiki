@@ -73,7 +73,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 * We asked our questions about the requirements to the TA at the customer meeting.
 
 ---
- **Duration:** 
+ **Duration:** During the group and the customer meetings.
 
 ---
 

@@ -83,7 +83,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 ---
 
 
-**Type of work:** 
+**Type of work:**  Discussion, Deciding, Documentation
 
 ---
 **Conclusion:**

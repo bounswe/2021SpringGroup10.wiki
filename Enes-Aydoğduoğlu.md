@@ -90,3 +90,22 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 **Conclusion:**
 </details>
 
+<details>
+<summary>Week 4</summary>
+
+---
+**Task:**
+
+
+---
+**Duration:**  
+
+---
+**Type of work:** 
+
+---
+**Conclusion:** 
+
+</details>
+
+

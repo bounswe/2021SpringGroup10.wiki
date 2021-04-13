@@ -34,6 +34,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 
 ---
 **Conclusion:** We did not have very difficult tasks this week. We handled our tasks easily. I and my group friends performed all the tasks in the "Infrastructure setup and research" file.
+---
 </details>
 
 

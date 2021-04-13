@@ -19,6 +19,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 <details>
 <summary>Week 1</summary>
 
+---
 **Task:**
 
 * I introduced myself to my group mates.
@@ -39,7 +40,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 <details>
 <summary>Week 2 (30.03.2021-05.04.2021)</summary>
 
-
+---
 **Task:**
 
 * I read the project descriptions and participated in the group voting. As a group, we discussed and determined the project that we prefer. The communicator sent this to the TA.
@@ -66,10 +67,10 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 <details>
 <summary>Week 3 (06.04.2021-12.04.2021)</summary>
 
-
+---
 **Task:**
-
-
+* I've created questions page and added the questions about user requirements.
+* We asked our questions about the requirements to the TA at the customer meeting.
 
 ---
  **Duration:** 

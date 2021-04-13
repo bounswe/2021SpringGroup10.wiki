@@ -89,7 +89,10 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 **Type of work:**  Discussion, Deciding, Documentation
 
 ---
-**Conclusion:**
+**Conclusion:** We prepared the project requirements and uploaded them to [Requirements page](https://github.com/bounswe/2021SpringGroup10/wiki/Requirements). We wrote our [Questions](https://github.com/bounswe/2021SpringGroup10/wiki/Questions) about the project and asked these [Questions](https://github.com/bounswe/2021SpringGroup10/wiki/Questions) to the TA at the customer meeting.We have successfully completed all of the tasks we had to do this week.
+
+---
+
 </details>
 
 <details>

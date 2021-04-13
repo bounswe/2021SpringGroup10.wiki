@@ -106,6 +106,10 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 **Duration:**  
 
 ---
+
+**Issues:**
+
+---
 **Type of work:** 
 
 ---

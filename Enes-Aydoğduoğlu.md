@@ -100,6 +100,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 
 ---
 **Task:**
+* Before the group meeting, I took a look at the user scenarios and mockups of the old groups to understand format.
 
 
 ---

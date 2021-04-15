@@ -127,6 +127,8 @@
 
 ### <a name="125-searching-filtering"></a> 1.2.5. Searching/Filtering
 * **1.2.5.1.** Upon searching related people and posts shall be indexed.
+* **1.2.5.2.** Upon searching, search history will be displayed.
+
 
 ### <a name="126-home-page"></a> 1.2.6. Home Page
 * **1.2.6.1.** System shall provide search bar, tabs and community posts.

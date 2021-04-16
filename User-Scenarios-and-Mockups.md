@@ -57,15 +57,15 @@
 * When he clicked on the notification bar, he saw that 35 people click the "I intend to participate button".
 * Because he hesitates over covid-19, he gave up on participating in camping event.
 
-<details>
+</details>
 
 
 <details>
 <summary> Scenario 2</summary>
 * Scenario 2
-<details>
+</details>
 
 <details>
 <summary> Scenario 3</summary>
 * Scenario 3
-<details>
+</details>

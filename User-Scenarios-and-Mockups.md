@@ -62,10 +62,10 @@
 
 <details>
 <summary> Scenario 2</summary>
-* Scenario 2
+* .........Scenario 2...........
 </details>
 
 <details>
 <summary> Scenario 3</summary>
-* Scenario 3
+* .........Scenario 3...........
 </details>

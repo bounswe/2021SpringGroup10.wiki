@@ -44,6 +44,7 @@
 * **PSP (Purpose Spesific Post) Template:** Basic post template that could be configured to made a community default by creator for members to use. Provided by the system.
 * **Public Content:** Content which is visible to not only subscribers, but all users and guests.
 * **Subscription:** Action that a user can take. After the subscription, a user can reach all the content from subscribed community.
+* **Turning on notifications of a post:** The action of receiving notifications about any interactions related to the post.
 * **User:** Person who registered to the application. This person can use all benefits of the application. For example he/she can create or join to a community while being able to keep contact with other users.  
 ---
 # <a name="1-functional-requirements"></a> 1. Functional Requirements  
@@ -94,6 +95,7 @@
   * **1.1.4.2.2.** Community members shall be able to specify participation status to Events
   * **1.1.4.2.3.** Community members shall be able to view Community Posts and Events
   * **1.1.4.2.4.** Community members shall be able to view Community's other members.
+  * **1.1.4.2.5.** Community members shall be able to turn on notifications of posts published in the community.
 
 * <a name="1143-community-admin"></a> **1.1.4.3. Community Admin**
   * **1.1.4.3.1** Community admins shall inherit the Community Member's requirements specified in requirement 1.1.4.2.

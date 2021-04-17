@@ -33,6 +33,7 @@
 * **Community Member:** User who joined to a community to experience or joy. The user can reach to the content of the community.
 * **Content:** Anything published in a Community.
 * **Direct Message:** Communication style that allows two users to chat privately.
+* **Engaging discussion:** Replying a comment.
 * **Event:** A content which is an invitation and announcement for some activities.
 * **Field:** A single piece of information that is part of a post or a template.
 * **Follower:** A user who wants to see some other users content. To be a Follower, the user should be approved by the aimed user.

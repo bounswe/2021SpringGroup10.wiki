@@ -37,7 +37,7 @@ I've organized the meeting notes and enhanced the style of the sidebar of the wi
 
 
 <details>
-<summary>Week 2</summary>
+<summary>Week 2-3</summary>
 
 **Task:**
 * The main task of the week was deciding on the project and discussing the requirements of the project.

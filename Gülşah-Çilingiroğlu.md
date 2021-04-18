@@ -8,7 +8,7 @@ You can contact me via:
 
 # Weekly Efforts
 <details>
-  <summary>Week 1</summary>
+  <summary>Week 1 (30.03.2021 - 05.04.2021)</summary>
 
 ## Task
 
@@ -21,7 +21,7 @@ You can contact me via:
 ---
 
 <details>
-  <summary>Week 2</summary>
+  <summary>Week 2 (06.04.2021 - 12.04.2021)</summary>
 
 ## Task
 
@@ -34,7 +34,7 @@ You can contact me via:
 ---
 
 <details>
-  <summary>Week 3</summary>
+  <summary>Week 3 (13.04.2021 - 19.04.2021)</summary>
 
 ## Task
 

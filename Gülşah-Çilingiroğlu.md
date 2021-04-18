@@ -16,7 +16,7 @@ You can contact me via:
 
 ## Type of Work
 
-<details>
+</details>
 
 ---
 
@@ -29,7 +29,7 @@ You can contact me via:
 
 ## Type of Work
 
-<details>
+</details>
 
 ---
 
@@ -42,4 +42,4 @@ You can contact me via:
 
 ## Type of Work
 
-<details>
+</details>

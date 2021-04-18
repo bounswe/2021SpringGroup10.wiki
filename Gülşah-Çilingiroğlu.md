@@ -25,6 +25,8 @@ You can contact me via:
 
 ## Task
 
+* The task of this week was to determine the requirements of our project.
+
 ## Duration
 
 ## Type of Work

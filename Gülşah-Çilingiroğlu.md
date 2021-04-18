@@ -12,7 +12,7 @@ You can contact me via:
 
 ## Task
 
-##Duration
+## Duration
 
 ## Type of Work
 
@@ -25,7 +25,7 @@ You can contact me via:
 
 ## Task
 
-##Duration
+## Duration
 
 ## Type of Work
 
@@ -38,7 +38,7 @@ You can contact me via:
 
 ## Task
 
-##Duration
+## Duration
 
 ## Type of Work
 

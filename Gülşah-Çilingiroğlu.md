@@ -9,4 +9,37 @@ You can contact me via:
 # Weekly Efforts
 <details>
   <summary>Week 1</summary>
+
+## Task
+
+##Duration
+
+## Type of Work
+
+<details>
+
+---
+
+<details>
+  <summary>Week 2</summary>
+
+## Task
+
+##Duration
+
+## Type of Work
+
+<details>
+
+---
+
+<details>
+  <summary>Week 3</summary>
+
+## Task
+
+##Duration
+
+## Type of Work
+
 <details>

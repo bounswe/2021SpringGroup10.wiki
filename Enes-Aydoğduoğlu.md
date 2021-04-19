@@ -106,7 +106,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 
 
 ---
-**Duration:**  5 hours(meetings included)
+**Duration:**  6 hours(meetings included)
 
 ---
 

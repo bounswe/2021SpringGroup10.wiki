@@ -61,3 +61,36 @@ Meeting with group members and decision of requirements. Taking notes, communica
 
 ---
 </details>
+<details>
+   <summary>Week 4 </summary>
+
+## Task
+
+#### Main Task:
+* Creating Scenarios and Mockups
+
+#### General Task:
+* Meeting with group members
+* Dividing main task into three parts and assigning them
+* Updating the [Home Wiki Page](https://github.com/bounswe/2021SpringGroup10/wiki)
+
+### Documentation
+* In group meeting, we thought about general scenerios a user might face with. We found 3 main story. Me and my two friends choose the scenerio in which a user will create a community and take actions accordingly.
+
+* Our subgroup planned a meeting to discuss the actions.
+
+* We decided main schema of the actions in the meeting. First, the user should click "Create a community" button. Then, the user will determine the properties of the community and edit the properties of the post types. After that, the user will moderate the members. 
+
+* Our project team planned another meeting to discuss the all scenerios together. We specified needed image schemas and arrenged the order of implementing it. Decided the main appearence of the app.
+
+* Our subgroup arranged another meeting to create mockups according to the our notes.
+
+* We created scenerio completely and added the mockups to it. After that, uploaded it to the GitHub repository in this [page](https://github.com/bounswe/2021SpringGroup10/wiki/User-Scenarios-and-Mockups)
+
+## Duration
+Team gathered to divide the tasks into subgroups and review scenerios and needed mockups. The team meetings took us approximately 2 hours in total. Subgroup operations last more than that. The creation of scenerio and visualizing it last approximately 4 hours. Documentation and updating the wiki page was short tasks like less than 30 minutes.
+
+## Type of Work
+Meeting with team members and subgroup members. Dividing and allocating the main task to subgroups. Deciding the details of the scenerio. Reviewing all scenerios and arranging a plan to create mockups syncronously. Creation of the mockups.
+
+</details>

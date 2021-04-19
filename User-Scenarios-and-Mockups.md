@@ -34,8 +34,8 @@
 * 1.1.4.2.2. Community members shall be able to specify participation status to Events.
 * 1.1.4.2.3. Community members shall be able to view Community Posts and Events.
 * 1.1.4.2.4. Community members shall be able to view Community's other members.
+* 1.1.4.2.5. Community members shall be able to turn on notifications of posts published in the community.
 
-* 1.2.1.1. System shall be able to recommend content and persons of interest.
 * 1.2.2.1. Users subscribe to the post shall be notified with the developments on that post.
 * 1.2.4.1. Posts, shared by authorized members shall be displayed on the community timeline.
 * 1.2.4.3. Posts shall have comment section.
@@ -51,7 +51,7 @@
 * This post, whose type is determined by the creator, contains the button "I will participate". Also this post has a counter showing the number of people who clicked the "I will participate button".
 * Ahmet clicked the "I will participate button".
 * "Can those who are considering participating in the event please click the "I will participate button"? Because I am worried about Covid-19, I do not think to come if the number of participants will be greater than 20." Ahmet left this comment under the post.
-* He subscribed to post because he wanted to receive notifications to check the number of participants.
+* He turned on notifications of the post because he wanted to be notified about the number of participants.
 * When he re-entered the app after a while, he saw that there were some notifications.
 * When he clicked on the notification bar, he saw that 30 people click the "I will participate button".
 * Because he hesitates over covid-19, he gave up on participating in camping event.

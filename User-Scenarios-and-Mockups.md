@@ -56,6 +56,12 @@
 * When he clicked on the notification bar, he saw that 35 people click the "I intend to participate button".
 * Because he hesitates over covid-19, he gave up on participating in camping event.
 
+![WhatsApp Image 2021-04-19 at 14 52 46](https://user-images.githubusercontent.com/56451956/115268476-fb3e2700-a142-11eb-9253-b9d7d706d0ef.jpeg)
+![WhatsApp Image 2021-04-19 at 14 20 18 (1)](https://user-images.githubusercontent.com/56451956/115268779-4d7f4800-a143-11eb-8f7d-5ab06806a30a.jpeg)
+![WhatsApp Image 2021-04-19 at 14 20 19](https://user-images.githubusercontent.com/56451956/115268904-6ee03400-a143-11eb-81de-d8ae294f67db.jpeg)
+![WhatsApp Image 2021-04-19 at 14 20 19 (1)](https://user-images.githubusercontent.com/56451956/115268966-83243100-a143-11eb-97a5-c84c90a959d3.jpeg)
+![WhatsApp Image 2021-04-19 at 14 20 19 (2)](https://user-images.githubusercontent.com/56451956/115269072-9f27d280-a143-11eb-88de-1cff7103c91d.jpeg)
+
 </details>
 
 

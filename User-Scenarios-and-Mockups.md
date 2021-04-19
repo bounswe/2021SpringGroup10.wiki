@@ -73,15 +73,15 @@
 
 ## Story
 
-Gokberk yilmaz is a computer engineering student in Bogazici university.
+Gokberk Yılmaz is a computer engineering student in Bogazici University.
 Because he is interested in IT, he want to be a part of Compec. After 2 years of
-membership, he was elected as leader of the clup. However many people are unaware of the club's meetings and events.
+membership, he was elected as leader of the club. However many people are unaware of the club's meetings and events.
 Therefore he wants to solve this problem.
 
 
 ## Goals
-*He wants to promote his clup.
-*Therefore he wants to create a public community for his clup.
+* He wants to promote his club.
+* Therefore he wants to create a public community for his club.
 
 ## Preconditions
 

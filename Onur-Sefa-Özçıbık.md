@@ -3,7 +3,7 @@ Hi everyone.
 I am computer engineering student at Bogazici University. I am curios about machine learning and artificial intelligence technology. So that, I generally search for internships in startups in which I have a way to improve myself in those areas like [Sestek](https://www.sestek.com) or [Masraff](https://www.masraff.co/?gclid=Cj0KCQjw1PSDBhDbARIsAPeTqrdfH2xSOcoKttNkP9bTO_-tD5U-9pOSpWPxcyqRnNWE33Ci1EODW2gaAhABEALw_wcB).
 
 ### Hobbies
-I really enjoy painting. You can find some of my art [here](https://www.instagram.com/artvoke/). 
+I really enjoy painting. You can find some of my art [here](https://www.instagram.com/artvoke/).  
 Istanbul is a beautiful place. Camping and riding a bike with friends makes it a lovely place.
 
 ### Contact

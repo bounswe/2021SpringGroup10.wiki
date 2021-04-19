@@ -15,10 +15,8 @@
 * Later I, wrote system-requirements glossary for the terms that we will be using for the rest of the project in order to prevent confusion.
 * Attended to our first customer meeting.
 
----
 **Duration:** 3-4 hours (meetings included)
 
----
 **Type of Work:** Research, documentation, discussion.
 </details>
 
@@ -29,10 +27,9 @@
 * Before our weekly meeting I read few examples of user-scenarios from the previous years.
 * Attended to our meeting. After being divided into three teams as group I was assigned to create a user scenario with Safa and Enes. 
 * Later on an other meeting with Safa and Enes, we prepared an outline of our scenario. [Scenario 1](https://github.com/bounswe/2021SpringGroup10/wiki/User-Scenarios-and-Mockups). I was assigned to prepare the mockups. 
----
+
 **Duration:** 7 hours (meetings included)
 
----
 **Type of Work:** Discussion, mockup preparing.
 
 </details>

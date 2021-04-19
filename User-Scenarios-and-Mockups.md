@@ -48,12 +48,12 @@
 * He took his phone and opened the application.
 * He previously had registered to the application so, he entered his e-mail address and password and he signed into the application.
 * He saw #bouncamping's post on feed page. This post was about camping event and attracted his attention.
-* This post, whose type is determined by the creator, contains the button "I intend to participate". Also this post has a counter showing the number of people who clicked the "I intend to participate button".
-* Ahmet clicked the "I intend to participate button".
-* "Can those who are considering participating in the event please click the "I intend to participate button"? Because I am worried about Covid-19, I do not think to come if the number of participants will be greater than 20." Ahmet left this comment under the post.
+* This post, whose type is determined by the creator, contains the button "I will participate". Also this post has a counter showing the number of people who clicked the "I will participate button".
+* Ahmet clicked the "I will participate button".
+* "Can those who are considering participating in the event please click the "I will participate button"? Because I am worried about Covid-19, I do not think to come if the number of participants will be greater than 20." Ahmet left this comment under the post.
 * He subscribed to post because he wanted to receive notifications to check the number of participants.
 * When he re-entered the app after a while, he saw that there were some notifications.
-* When he clicked on the notification bar, he saw that 35 people click the "I intend to participate button".
+* When he clicked on the notification bar, he saw that 35 people click the "I will participate button".
 * Because he hesitates over covid-19, he gave up on participating in camping event.
 
 ![WhatsApp Image 2021-04-19 at 14 52 46](https://user-images.githubusercontent.com/56451956/115268476-fb3e2700-a142-11eb-9253-b9d7d706d0ef.jpeg)

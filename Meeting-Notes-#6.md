@@ -23,7 +23,6 @@
 
 ## **Decisions Taken**
 * The user shall be able to subscribe multiple communities.
-* topic takip edip güncelleme alınacak.
 * The user shall be able to view public posts of followed friends.
 * A post shall be related to only one topic.
 * Authorizations are in our control.

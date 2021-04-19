@@ -53,3 +53,23 @@ I've organized the meeting notes and enhanced the style of the sidebar of the wi
 **Duration:**
 * Discussions on the requirements took approximately 2 hours. I've spent 1 hour to document the meeting notes. I've also spent 1 hour for creating seperate issues for all team members for voting on the poll. Checkboxes was way too practical. Creating the Requirements page, adding inline links, styling and adding the user requirements took 4-5 hours. It seems like an easy job but concentrating on details taking unexpectedly long time.
 </details>
+
+<details>
+<summary>Week 4</summary>
+
+**Task:** Creating user scenarios and mockups.  
+  * This week we decided to create 3 user scenarios and create needed mockups.
+  * We've seperated into 3 teams to create user scenarios.
+  * Me, Enes and Taha were a team and we created [user scenario 1](https://github.com/bounswe/2021SpringGroup10/wiki/User-Scenarios-and-Mockups).
+  * We had a meeting to discuss the details of the scenario.
+  * Enes wrote down the scenario and submitted into github.
+  * I reviewed the scenario and made some changes to make the scenario more clear.
+  * This week we had 2 main weekly meetings and I took all the meeting notes and posted on github [*1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%237) [*2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%238).
+  * Last week we had a customer meeting with the TA and add new features to the project like adding notifications on posts. [Here is the notes of the meeting](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%236)
+  * I've added these changes in the requirements page and added some words to the glossary to prevent the ambiguity.
+
+**Duration:** There were no continuous effort. We had 3 meetings this week, 1 meeting with the small team to discuss the scenario 1 and 2 meetings with the all group members. Each meeting lasted at least 1 hour. Repeatedly reviewing  the requirements and scenario page and also preparing the meeting notes took also some time. 
+
+**Type of work:** Reviewing and fixing small issues.
+
+</details>

@@ -197,7 +197,7 @@ necessary fields.
 
 * Mabel Brooks is a Computer Science student in University of Birmingham. 
 * She is very excited about her next semester in Bogazici. 
-* In her last days in England, she wants to learn more about Bogazici and its atmosphere. 
+* In her last days in England, she wants to learn more about Bogazici, its courses and atmosphere. 
 * She even became a member of Bogazici Community in the app in order to meet some people and follow some student clubs before coming here.
 
 ## Goals
@@ -208,8 +208,8 @@ necessary fields.
 ## Preconditions
 
 * Mabel has already signed up to the application.
-* Mabel has already signed in to the application.
-* Mabel previously had subscribed to Bogazici Community.
+* Mabel has already logged in to the application.
+* Mabel previously had subscribed to Bogazici ESN, Boğaziçi Buddy and Boğaziçi Direnişi Communities.
 
 
 ## Acceptance Criteria
@@ -229,7 +229,7 @@ necessary fields.
 
 ## Scenario with Mockups
 
-* She logged into her account and scrolled down on the feed.
+* She opened the app and scrolled down on the feed.
 
 * She only wanted to see community posts, so she chose community filtering option.
 

@@ -7,7 +7,7 @@ Hi, I'm Gökberk. I am a junior computer engineering student at [Bogazici Univer
 ### WEEKLY EFFORTS
 
 <details>
-<summary>Week2</summary>
+<summary>Weeks 2&3</summary>
 
 #### Main Task
 * Deciding requirements and have a better-defined project on our plate as a team

@@ -191,9 +191,14 @@ necessary fields.
 
 ## Preconditions
 
+* Mabel has already signed up to the application.
+* Mabel has already signed in to the application.
+* Mabel previously had subscribed to Bogazici Community.
 
 
 ## Acceptance Criteria
+
+
 
 
 ## Scenario with Mockups

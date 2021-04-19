@@ -173,7 +173,10 @@ necessary fields.
 
 ## Persona
 
-
+* Mabel Brooks
+* 21 years old
+* Currently pursuing bachelor's degree in Birmingham
+* She is going to be in Bogazici University next semester as an Erasmus Student
 
 ## Story
 

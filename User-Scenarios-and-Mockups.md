@@ -180,6 +180,10 @@ necessary fields.
 
 ## Story
 
+* Mabel Brooks is a Computer Science student in University of Birmingham. 
+* She is very excited about her next semester in Bogazici. 
+* In her last days in England, she wants to learn more about Bogazici and its atmosphere. 
+* She even became a member of Bogazici Community in the app in order to meet some people and follow some student clubs before coming here.
 
 ## Goals
 

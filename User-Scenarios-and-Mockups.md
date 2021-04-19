@@ -187,7 +187,8 @@ necessary fields.
 
 ## Goals
 
-
+* She wants to get to know Bogazici and discover new student clubs.
+* She wants to find her department's community so that she can find answers to any question she may have about the department and courses.
 
 ## Preconditions
 

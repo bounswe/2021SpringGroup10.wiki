@@ -30,9 +30,9 @@
 ## Acceptance Criteria
 
 * 1.1.2.1.   Registered users shall be able to sign in via username/password or e-mail/password.
-* 1.1.4.2.1. Community members should be able to contribute to content in a Community within the predetermined ranges that Community Creator has ruled:
-* 1.1.4.2.2. Community members shall be able to specify participation status to Events
-* 1.1.4.2.3. Community members shall be able to view Community Posts and Events
+* 1.1.4.2.1. Community members should be able to contribute to content in a Community within the predetermined ranges that Community Creator has ruled.
+* 1.1.4.2.2. Community members shall be able to specify participation status to Events.
+* 1.1.4.2.3. Community members shall be able to view Community Posts and Events.
 * 1.1.4.2.4. Community members shall be able to view Community's other members.
 
 * 1.2.1.1. System shall be able to recommend content and persons of interest.
@@ -198,6 +198,16 @@ necessary fields.
 
 ## Acceptance Criteria
 
+* 1.1.4.2.1. Community members should be able to contribute to content in a Community within the predetermined ranges that Community Creator has ruled.
+* 1.1.4.2.3. Community members shall be able to view Community Posts and Events.
+* 1.2.1.1. System shall be able to recommend content and persons of interest.
+* 1.2.3.3. According to the community privacy options users having the right to see the posts shall be authorized accordingly.
+* 1.2.4.1. Posts, shared by authorized members shall be displayed on the community timeline.
+* 1.2.4.3. Posts shall have comment section.
+* 1.2.5.1. Upon searching related people and posts shall be indexed.
+* 1.2.5.2. Upon searching, search history will be displayed.
+* 1.2.6.1. System shall provide search bar, tabs and community posts.
+* 1.2.6.2. System should provide community posts that users are registered.
 
 
 

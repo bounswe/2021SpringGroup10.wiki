@@ -231,14 +231,26 @@ necessary fields.
 
 * She opened the app and scrolled down on the feed.
 
+![](https://user-images.githubusercontent.com/47863600/115297336-c347db80-a164-11eb-843f-ea9e739436bf.png)
+
 * She only wanted to see community posts, so she chose community filtering option.
+
+![](https://user-images.githubusercontent.com/47863600/115297344-c5aa3580-a164-11eb-91e1-91ef88908f3e.png)
 
 * She saw #ESN Bogazici post on the feed and went to community's page by clicking on the community name above the post.
 
+![](https://user-images.githubusercontent.com/47863600/115297347-c642cc00-a164-11eb-9550-8c70cfa2aa01.png)
+
 * She wanted to find someone in her department but there was not any post related to Cmpe or posted by someone in the department in ESN Community. In order to find the department's community, she typed 'Bogazici Cmpe' in the search box.
+
+![](https://user-images.githubusercontent.com/47863600/115297350-c773f900-a164-11eb-8008-a5aeb29b9c7b.png)
 
 * At first, user profiles appeared in the search page as default.
 
+![](https://user-images.githubusercontent.com/47863600/115297352-c773f900-a164-11eb-8ab4-e6cd704afac0.png)
+
 * Below the search history, she saw the filtering option just as on the feed for community and user profiles. She chose community filter and found Bogazici Cmpe Community.
+
+![](https://user-images.githubusercontent.com/47863600/115297353-c80c8f80-a164-11eb-8b38-cc7dc64bf686.png)
 
 </details>

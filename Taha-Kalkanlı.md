@@ -6,7 +6,7 @@
 
 <details>
 <summary>Week 2-3</summary>
-** Task: ** 
+**Task:** 
 * I read the project descriptions and discussed with my group members on which project we should take.
 * After assigned with the project number 4, I studied the project and tried to have deeper understanding of it.
 * Before our weekly meeting I read the requirements page of other groups from the previous years as an example.
@@ -15,9 +15,9 @@
 * Attended to our first customer meeting.
 
 ---
-** Duration: ** 3-4 hours (meetings included)
+**Duration:** 3-4 hours (meetings included)
 ---
-** Type of Work: **
+**Type of Work:**
 </details>
 
 <details>

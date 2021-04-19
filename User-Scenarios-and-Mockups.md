@@ -47,7 +47,7 @@
 * Ahmet got tired while studying and took a break. 
 * He took his phone and opened the application.
 * He previously had registered to the application so, he entered his e-mail address and password and he signed into the application.
-* He saw #bounmountaineering's post on feed page. This post was about camping event and attracted his attention.
+* He saw #bouncamping's post on feed page. This post was about camping event and attracted his attention.
 * This post, whose type is determined by the creator, contains the button "I intend to participate". Also this post has a counter showing the number of people who clicked the "I intend to participate button".
 * Ahmet clicked the "I intend to participate button".
 * "Can those who are considering participating in the event please click the "I intend to participate button"? Because I am worried about Covid-19, I do not think to come if the number of participants will be greater than 20." Ahmet left this comment under the post.

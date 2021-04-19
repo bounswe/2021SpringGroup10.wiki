@@ -7,12 +7,12 @@
 <details>
 <summary>Week 2-3</summary>
 **Task:**
-* I read the project descriptions and discussed with my group members on which project we should take.
-* After assigned with the project number 4, I studied the project and tried to have deeper understanding of it.
-* Before our weekly meeting I read the requirements page of other groups from the previous years as an example.
-* Attended to our group meeting in which Ekin, Ekrem and I discussed on our project's system-requirements and took notes. We also prepared questions that we had about the project for the customer meeting.
-* Later I, wrote system-requirements glossary for the terms that we will be using for the rest of the project in order to prevent confusion.
-* Attended to our first customer meeting.
+*I read the project descriptions and discussed with my group members on which project we should take.
+*After assigned with the project number 4, I studied the project and tried to have deeper understanding of it.
+*Before our weekly meeting I read the requirements page of other groups from the previous years as an example.
+*Attended to our group meeting in which Ekin, Ekrem and I discussed on our project's system-requirements and took notes. We also prepared questions that we had about the project for the customer meeting.
+*Later I, wrote system-requirements glossary for the terms that we will be using for the rest of the project in order to prevent confusion.
+*Attended to our first customer meeting.
 
 ---
 **Duration:** 3-4 hours (meetings included)

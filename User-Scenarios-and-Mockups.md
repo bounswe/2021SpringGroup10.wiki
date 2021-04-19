@@ -61,7 +61,105 @@
 
 <details>
 <summary> Scenario 2</summary>
-* .........Scenario 2...........
+
+## Persona
+
+* Gökberk Yılmaz 
+* 21 years old
+* Event Organizer
+* Currently pursuing bachelor's degree
+* Leader of Compec in Bogazici university
+
+
+## Story
+
+Gokberk yilmaz is a computer engineering student in Bogazici university.
+Because he is interested in IT, he want to be a part of Compec. After 2 years of
+membership, he was elected as leader of the clup. However many people are unaware of the club's meetings and events.
+Therefore he wants to solve this problem.
+
+
+## Goals
+*He wants to promote his clup.
+*Therefore he wants to create a public community for his clup.
+
+## Preconditions
+
+* Gökberk has already signed up to the application.
+* Gökberk has already signed in to the application.
+* Gökberk previously had subscribed to some communities.
+
+## Acceptance Criteria
+
+* 1.1.2.1. Registered users shall be able to sign in via username/password or e-mail/password.
+* 1.1.4.3.4. Community admins shall be able to set privacy options of the Community.
+* 1.1.4.3.3. Community admins shall be able to give authorization to the Community members.
+* 1.1.4.3.2. Community Creator is the default Community Admin.
+* 1.1.4.3.8. Community admins shall be able to publish/edit the Community Manifest
+* 1.2.3.1. Users who accept the invitations shall re-authorized.
+* 1.2.4.2. Users shall be authorized according to the community creators decisions.
+
+## Scenario with Mockups
+
+* He logs into his account and main page is opened  
+  
+  
+  <img src="https://user-images.githubusercontent.com/47897538/115260192-34729900-a13b-11eb-89c8-0fe919acfd0f.png" width="300"  height="500">
+  
+  
+  
+
+* He clicks create a new community button and writes some necessary informations about community
+  
+  
+  <img src="https://user-images.githubusercontent.com/47897538/115261506-59b3d700-a13c-11eb-99c6-4921df1c40e7.png" width="300" height="500">  
+  
+  
+  
+  
+* App navigates him to community page  
+ 
+  
+  
+  
+  
+  
+
+  <img src="https://user-images.githubusercontent.com/47897538/115262246-068e5400-a13d-11eb-8c87-f30efeecb283.png" width="300" height="500">  
+  
+  
+    
+
+* He decides that some features and information fields of the posts should always be filled. Therefore he opens "edit post type" section and marks the
+necessary fields.  
+
+  
+  
+  
+  ​<img src="https://user-images.githubusercontent.com/47897538/115263290-f7f46c80-a13d-11eb-9dad-0976b168cc4b.png" width="300" height="500">
+  
+  
+ 
+ 
+  
+  
+  
+*  After a few days, some new people join the community and Gökberk decides to promote " onurr " as moderator of the community. For that, he clicks
+" three dot ".
+
+ 
+   <img src="https://user-images.githubusercontent.com/47897538/115262601-5e2cbf80-a13d-11eb-8e1f-30389b8f878d.png" width="300" height="500">  
+  
+
+* He opens " members " section and clicks the green arrow of " onurr ". 
+  
+  
+  
+  ​<img src="https://user-images.githubusercontent.com/47897538/115267397-cbdaea80-a141-11eb-9a40-1578fdc765c4.png" width="300" height="500">
+
+  
+ 
+
 </details>
 
 <details>

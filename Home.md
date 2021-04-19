@@ -30,6 +30,12 @@
   <summary>Week 3</summary>
 
   * [Meeting 3.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%235)
+  * [Meeting 3.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%236)
+</details>
+<details>
+  <summary>Week 4</summary>
+
+  * [Meeting 4.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%237)
 </details>
 
 ## Communication Plan
@@ -38,6 +44,10 @@ You can address our communication from [here](https://github.com/bounswe/2021Spr
 ## Requirements
 Functional and Non-Functional Requirements are [here](https://github.com/bounswe/2021SpringGroup10/wiki/Requirements) with the glossary part.
 Also, associated questions can be inspected from [here](https://github.com/bounswe/2021SpringGroup10/wiki/Questions).
+
+## User Scenarios and Mockups
+The main scenarios a user might experience specified [here](https://github.com/bounswe/2021SpringGroup10/wiki/User-Scenarios-and-Mockups) with the mockups. 
+
 
 ## Research Source
 [GitHub Repositories](https://github.com/bounswe/2021SpringGroup10/wiki/GitHub-Repositories)

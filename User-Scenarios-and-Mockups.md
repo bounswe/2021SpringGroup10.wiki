@@ -214,5 +214,16 @@ necessary fields.
 
 ## Scenario with Mockups
 
+* She logged into her account and scrolled down on the feed.
+
+* She only wanted to see community posts, so she chose community filtering option.
+
+* She saw #ESN Bogazici post on the feed and went to community's page by clicking on the community name above the post.
+
+* She wanted to find someone in her department but there was not any post related to Cmpe or posted by someone in the department in ESN Community. In order to find the department's community, she typed 'Bogazici Cmpe' in the search box.
+
+* At first, user profiles appeared in the search page as default.
+
+* Below the search history, she saw the filtering option just as on the feed for community and user profiles. She chose community filter and found Bogazici Cmpe Community.
 
 </details>

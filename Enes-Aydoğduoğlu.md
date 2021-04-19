@@ -102,7 +102,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 **Task:**
 * Before the group meeting, I took a look at the user scenarios and mockups of the old groups to understand format.
 * We divided into 3 groups. I, Safa Burak and Taha were responsible for user scenario 1. We had a meeting to create scenario 1. We discussed and created the user scenario 1. We decided what the required mockups were.
-* I created [User Scenarios and Mockups page](https://github.com/bounswe/2021SpringGroup10/wiki/User-Scenarios-and-Mockups) and I documented the user scenario 1 on this page (mockups are prepared by [Taha](https://github.com/bounswe/2021SpringGroup10/wiki/Taha-Kalkanl%C4%B1)).
+* I created [User Scenarios and Mockups page](https://github.com/bounswe/2021SpringGroup10/wiki/User-Scenarios-and-Mockups) and I documented the user scenario 1 on this page (mockups were prepared by [Taha](https://github.com/bounswe/2021SpringGroup10/wiki/Taha-Kalkanl%C4%B1)).
 
 
 ---
@@ -117,7 +117,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 **Type of work:** Research, Discussion, Deciding, Documentation
 
 ---
-**Conclusion:** 
+**Conclusion:** We held a group meeting after the homework was announced.In the group meeting, we were divided into small groups of 3 people each.My group(Me, Safa Burak, Taha) was responsible for the first scenario. The first user scenario and other required scenarios were created and added to the user scenarios page. This week's tasks were completed by our group.
 
 </details>
 

@@ -60,11 +60,11 @@
 
 ![WhatsApp Image 2021-04-19 at 14 52 46](https://user-images.githubusercontent.com/56451956/115268476-fb3e2700-a142-11eb-9253-b9d7d706d0ef.jpeg)
 
-2- When signed into the application, the feed page appeared at first. #bouncamping's post took his attention.He clicked the post to see the content of the post.
+2- When signed into the application, the feed page appeared at first. #bouncamping's post took his attention.
 
 ![WhatsApp Image 2021-04-19 at 14 20 18 (1)](https://user-images.githubusercontent.com/56451956/115268779-4d7f4800-a143-11eb-8f7d-5ab06806a30a.jpeg)
 
-3- He clicked the participation button, left a comment under post and clicked, he subscribed to post(clicked to the bell button).
+3- He clicked on the post to see the content of the post. He clicked the participation button, left a comment under post and he subscribed to the post(clicked to the bell button).
 
 ![WhatsApp Image 2021-04-19 at 14 20 19](https://user-images.githubusercontent.com/56451956/115268904-6ee03400-a143-11eb-81de-d8ae294f67db.jpeg)
 

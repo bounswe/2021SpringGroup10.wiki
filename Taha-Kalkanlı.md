@@ -6,19 +6,11 @@ Weekly Efforts:
 
 <details>
 <summary>Week 2-3</summary>
-asdfasdf
-asd
-fas
-df
-asdf
-as
-df
+---
 <details>
 
 <details>
 <summary>Week 4</summary>
-asdfasdfasdf
-asdfasdf
-asdfasdf
-sadfa
+---
+
 <details>

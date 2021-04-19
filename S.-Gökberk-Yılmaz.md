@@ -28,3 +28,27 @@ Reddit, Facebook, and Instagram were subjected to a comparison. Differences and 
 * group meeting, pair work for detecting non-functional requirements.
 
 </details>
+
+<details>
+   <summary>Week4</summary>
+
+#### Main Task:
+Software requirement elicitation and requirements validation
+
+#### General Tasks:
+* Writing scenarios
+* Making mockups
+
+#### Documentation
+* On our weekly meeting we clarified what should be done. Then we wrote 3 scenarios to catch the angle of a customer. Upon completion of scenarios, we split into three teams to continue with mockups.
+* I teamed with Onur and Berkay, we had 2nd scenario. Together we prepared our mockups by taking into account other teams' designs. We designed 5 pages in total: community creation, community members list, community home page, setting a template for possible community-specific posts, Moderator view of community page.
+
+[Here](https://github.com/bounswe/2021SpringGroup10/wiki/User-Scenarios-and-Mockups) you can see all scenarios and their mockups.
+
+#### Duration
+  Our weekly meeting took around 2 hours. And our teamwork was almost 3 hours. I spent 5 hours in this week for the project.
+
+#### Type of Work
+  Team meeting, scenario writing, and mockup design
+
+</details>

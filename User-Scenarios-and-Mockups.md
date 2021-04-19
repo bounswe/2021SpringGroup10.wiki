@@ -53,14 +53,29 @@
 * "Can those who are considering participating in the event please click the "I will participate button"? Because I am worried about Covid-19, I do not think to come if the number of participants will be greater than 20." Ahmet left this comment under the post.
 * He subscribed to post because he wanted to receive notifications to check the number of participants.
 * When he re-entered the app after a while, he saw that there were some notifications.
-* When he clicked on the notification bar, he saw that 35 people click the "I will participate button".
+* When he clicked on the notification bar, he saw that 30 people click the "I will participate button".
 * Because he hesitates over covid-19, he gave up on participating in camping event.
 
+1- Ahmet signed into app.
+
 ![WhatsApp Image 2021-04-19 at 14 52 46](https://user-images.githubusercontent.com/56451956/115268476-fb3e2700-a142-11eb-9253-b9d7d706d0ef.jpeg)
+
+2- When signed into the application, the feed page appeared at first. #bouncamping's post took his attention.He clicked the post to see the content of the post.
+
 ![WhatsApp Image 2021-04-19 at 14 20 18 (1)](https://user-images.githubusercontent.com/56451956/115268779-4d7f4800-a143-11eb-8f7d-5ab06806a30a.jpeg)
+
+3- He clicked the participation button, left a comment under post and clicked, he subscribed to post(clicked to the bell button).
+
 ![WhatsApp Image 2021-04-19 at 14 20 19](https://user-images.githubusercontent.com/56451956/115268904-6ee03400-a143-11eb-81de-d8ae294f67db.jpeg)
+
+4- When he re-entered the app after a while, he saw that there were some notifications (there was a mark on notification bar).
+
 ![WhatsApp Image 2021-04-19 at 14 20 19 (1)](https://user-images.githubusercontent.com/56451956/115268966-83243100-a143-11eb-97a5-c84c90a959d3.jpeg)
+
+5- He clicked on the notification bar and saw app's notifications.
+
 ![WhatsApp Image 2021-04-19 at 14 20 19 (2)](https://user-images.githubusercontent.com/56451956/115269072-9f27d280-a143-11eb-88de-1cff7103c91d.jpeg)
+
 
 </details>
 

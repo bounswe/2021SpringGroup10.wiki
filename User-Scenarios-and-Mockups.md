@@ -170,5 +170,26 @@ necessary fields.
 
 <details>
 <summary> Scenario 3</summary>
-* .........Scenario 3...........
+
+## Persona
+
+
+
+## Story
+
+
+## Goals
+
+
+
+## Preconditions
+
+
+
+## Acceptance Criteria
+
+
+## Scenario with Mockups
+
+
 </details>

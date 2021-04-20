@@ -29,7 +29,6 @@
 * **Community:** A platform with some ideology around particular subject. It is the main communication channel to share created purposeful content. 
 * **Community Admin:** Superior manager of a community. This person manages all the data of the community and the community members
 * **Community Creator:** User who created a community. This user is able to modify his/her community and its members.
-* **Community Data Type:** Community specific fields that are used in Community Post Types.
 * **Community Member:** User who joined to a community to experience or joy. The user can reach to the content of the community.
 * **Community Post Types:** Varios post types in a community, either created and customized by community creator or given default(text and event).
 * **Community Imperatives:** Compulsory fields that must take place in any of the community post types.
@@ -112,8 +111,7 @@
   * **1.1.4.3.7.** Community admins shall have no limits in contributing the Community content.
   * **1.1.4.3.8.** Community admins shall be able to publish/edit the Community Manifest
   * **1.1.4.3.9.** Community admins shall be able to close the Community.
-  * **1.1.4.3.10.** Community admins shall be able to create **Community Data Types**.
-  * **1.1.4.3.11.** Community admins shall be able to create **Community Post Types** by using default and also created data types.
+  * **1.1.4.3.10.** Community admins shall be able to create **Community Post Types** for the purpose of the Community.
 
 ## <a name="12-system-requirements"></a> 1.2. System Requirements  
 ### <a name="121-recommendation"></a> 1.2.1. Recommendation 
@@ -137,6 +135,7 @@
 ### <a name="125-searching-filtering"></a> 1.2.5. Searching/Filtering
 * **1.2.5.1.** Upon searching related people and posts shall be indexed.
 * **1.2.5.2.** Upon searching, search history will be displayed.
+* **1.2.5.3.** Community Post Types shall be able to be filtered in Community Page.
 
 
 ### <a name="126-home-page"></a> 1.2.6. Home Page

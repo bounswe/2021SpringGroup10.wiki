@@ -267,11 +267,13 @@ necessary fields.
 
 ## Story
 
-* She is currently in Antalya, looking for young tennis player talents. She did not find any people to play tennis with. She aims to find 
+* She came to Antalya for a tournament. 
+* After the tournament, she wants to stay there more and organize tennis events with talented young people who are interested in tennis. 
+* Since she dreams of settling in this city and become a tennis coach after her retirement, she wants to meet new people through these events.
 
 ## Goals
 
-* She wants to find new people to play tennis with by creating new community post type. 
+* She wants to find new people to play tennis with by creating new community post type, tennis event. 
 
 ## Preconditions
 

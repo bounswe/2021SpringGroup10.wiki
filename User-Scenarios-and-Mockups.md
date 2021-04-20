@@ -261,13 +261,28 @@ necessary fields.
 
 ## Persona
 
+* Maria Sharapova
+* She is 34 years old.
+* She is a professional tennis player.
+
 ## Story
+
+* She is currently in Antalya, looking for young tennis player talents. She did not find any people to play tennis with. She aims to find 
 
 ## Goals
 
+* She wants to find new people to play tennis with by creating new community post type. 
+
 ## Preconditions
 
+* She has already signed up to the application.
+* She has already logged in to the application.
+* She has already subscribed to Antalya Tennis Community.
+* She has clicked settings of post types of Antalya Tennis Community.
+
 ## Acceptance Criteria
+
+
 
 ## Scenario with Mockups
 

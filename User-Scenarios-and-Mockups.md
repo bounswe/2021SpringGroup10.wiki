@@ -269,7 +269,7 @@ necessary fields.
 
 ## Acceptance Criteria
 
-## ## Scenario with Mockups
+## Scenario with Mockups
 
 
 </details>

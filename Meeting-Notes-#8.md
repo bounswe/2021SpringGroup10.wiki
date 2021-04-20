@@ -28,5 +28,5 @@
 | Person     | Task        | Due Date |
 | ---------- | ----------- | -------- |
 | Taha, Enes, Safa | Creating mockup of login page and post page. | 19.04.2021 |
-| Ekrem, Ekin, Gülşah | Creating mockup for community creation page, feed and pop-ups | 19.04.2021 |
-| Berkay, Gökberk, Onur Sefa | Creating mockup for feed, Search page and Community page | 19.04.2021 |
+| Berkay, Gökberk, Onur Sefa | Creating mockup for community creation page, feed and pop-ups | 19.04.2021 |
+| Ekrem, Ekin, Gülşah | Creating mockup for feed, Search page and Community page | 19.04.2021 |

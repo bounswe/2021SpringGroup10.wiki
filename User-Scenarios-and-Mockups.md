@@ -8,8 +8,8 @@
 * Student
 * Currently pursuing bachelor's degree
 * Part-time software developer
-* interested in artificial intelligence 
-* crazy about hiking and camping
+* Interested in artificial intelligence 
+* Crazy about hiking and camping
 * He loves listening to music while coding
 
 

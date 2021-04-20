@@ -29,9 +29,9 @@
 * **Community:** A platform with some ideology around particular subject. It is the main communication channel to share created purposeful content. 
 * **Community Admin:** Superior manager of a community. This person manages all the data of the community and the community members
 * **Community Creator:** User who created a community. This user is able to modify his/her community and its members.
-* **Community Defaults:** Default fields that must take place in any of the community post types.
 * **Community Member:** User who joined to a community to experience or joy. The user can reach to the content of the community.
 * **Community Post Types:** Varios post types in a community, either created and customized by community creator or given default(text and event).
+* **Community Imperatives:** Compulsory fields that must take place in any of the community post types.
 * **Content:** Anything published in a Community.
 * **Default Posts:** "Community Post Types" that exist without the effort of community creator, upon a creation of a community. Text and Event.
 * **Direct Message:** Communication style that allows two users to chat privately.

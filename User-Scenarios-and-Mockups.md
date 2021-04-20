@@ -254,3 +254,23 @@ necessary fields.
 ![](https://user-images.githubusercontent.com/47863600/115297353-c80c8f80-a164-11eb-8b38-cc7dc64bf686.png)
 
 </details>
+
+---
+
+<details>
+<summary> Scenario 1</summary>
+
+## Persona
+
+## Story
+
+## Goals
+
+## Preconditions
+
+## Acceptance Criteria
+
+## ## Scenario with Mockups
+
+
+</details>

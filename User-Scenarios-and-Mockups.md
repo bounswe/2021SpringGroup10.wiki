@@ -282,6 +282,8 @@ necessary fields.
 
 ## Acceptance Criteria
 
+* 1.1.2.1. Registered users shall be able to sign in via username/password or e-mail/password.
+* 1.1.4.3.10. Community admins shall be able to create Community Post Types for the purpose of the Community.
 
 
 ## Scenario with Mockups

@@ -288,5 +288,10 @@ necessary fields.
 
 ## Scenario with Mockups
 
+![WhatsApp Image 2021-04-20 at 18 13 05](https://user-images.githubusercontent.com/56203332/115449999-0fa62080-a224-11eb-85fa-9d46a6258405.jpeg)
+
+![WhatsApp Image 2021-04-20 at 18 13 08](https://user-images.githubusercontent.com/56203332/115450022-1339a780-a224-11eb-8826-54391a134746.jpeg)
+
+![WhatsApp Image 2021-04-20 at 18 15 53](https://user-images.githubusercontent.com/56203332/115450027-15036b00-a224-11eb-83d1-717c320c7fef.jpeg)
 
 </details>

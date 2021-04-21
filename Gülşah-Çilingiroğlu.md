@@ -46,7 +46,7 @@ You can contact me via:
 
 ## Type of Work
 
-* Organizing and enhancement.
+Organizing and enhancement.
 
 </details>
 
@@ -69,7 +69,7 @@ You can contact me via:
 
 ## Type of Work
 
-* Discussion with group members.
+Discussion with group members.
 
 </details>
 
@@ -101,6 +101,6 @@ You can contact me via:
 
 ## Type of Work
 
-* Documenting and discussing with scenario group.
+Documenting and discussing with scenario group.
 
 </details>

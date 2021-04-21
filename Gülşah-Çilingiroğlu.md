@@ -85,14 +85,22 @@ You can contact me via:
 * I prepared scenario 3 with Ekin and Ekrem, we decided on the frames of our scenario at a zoom meeting on 16.04.2021.
 * While working on the scenario, I suggested that we should add a search history feature to our project. This feature was not included in our requirements.
 * We have decided on the frames we need.
-* Based on the frames of our scenario, I wrote the scenario and documented the user scenario 3 on [User Scenarios and Mockups page](https://github.com/bounswe/2021SpringGroup10/wiki/User-Scenarios-and-Mockups). Mockups are added by Ekin afterwards.
+* Based on the frames of our scenario, I wrote the scenario and documented the user scenario 3 on [User Scenarios and Mockups page](https://github.com/bounswe/2021SpringGroup10/wiki/User-Scenarios-and-Mockups). Mockups were added by Ekin afterwards.
 * At the PS hour, our TA has told us about the data types of our project. We decided to add a new scenario about community post types, how to create one.
 * We held another meeting about the new scenario. I wrote the scenario, added the mockups accordingly, and documented the user scenario 4 on User Scenarios and Mockups page under scenario 4 title.
 
 
-
 ## Duration
 
+* We had 4 meetings;
+* One with the scenario group to discuss the scenario 3,
+* 2 meetings were with the all group members,
+* Last one was a small meeting about the new scenario added.
+* Each meeting lasted around 1 hour.
+* Documenting scenarios also took some time around 1 hour.
+
 ## Type of Work
+
+* Documenting and discussing with scenario group.
 
 </details>

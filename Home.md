@@ -36,6 +36,8 @@
   <summary>Week 4</summary>
 
   * [Meeting 4.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%237)
+  * [Meeting 4.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%238)
+
 </details>
 
 ## Communication Plan

@@ -41,7 +41,7 @@ Meeting with group members and planning of future organisation. Getting used to 
 ---
 </details>
 <details>
-  <summary>Week 2</summary>
+  <summary>Week 2-3</summary>
 
 ## Task
 

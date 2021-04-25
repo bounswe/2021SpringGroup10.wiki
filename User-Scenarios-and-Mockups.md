@@ -62,15 +62,16 @@
 
 2- When signed into the application, the feed page appeared at first. #bouncamping's post took his attention.
 
-![WhatsApp Image 2021-04-19 at 14 20 18 (1)](https://user-images.githubusercontent.com/56451956/115268779-4d7f4800-a143-11eb-8f7d-5ab06806a30a.jpeg)
+![WhatsApp Image 2021-04-21 at 04 30 13](https://user-images.githubusercontent.com/56367453/115988959-88aacc80-a5c4-11eb-95fa-c194f7933dad.jpeg)
+
 
 3- He clicked on the post to see the detailed content of the post. He clicked the participation button, left a comment under post and he subscribed to the post(clicked to the bell button).
 
-![WhatsApp Image 2021-04-19 at 14 20 19](https://user-images.githubusercontent.com/56451956/115268904-6ee03400-a143-11eb-81de-d8ae294f67db.jpeg)
+![WhatsApp Image 2021-04-21 at 04 30 13 (1)](https://user-images.githubusercontent.com/56367453/115988953-85afdc00-a5c4-11eb-8a89-90274add4854.jpeg)
 
 4- When he re-entered the app after a while, he saw that there were some notifications (there was a mark on notification bar).
 
-![WhatsApp Image 2021-04-19 at 14 20 19 (1)](https://user-images.githubusercontent.com/56451956/115268966-83243100-a143-11eb-97a5-c84c90a959d3.jpeg)
+![WhatsApp Image 2021-04-21 at 04 30 13 (2)](https://user-images.githubusercontent.com/56367453/115988947-821c5500-a5c4-11eb-9bb1-1c0d13a21294.jpeg)
 
 5- He clicked on the notification bar and saw app's notifications.
 

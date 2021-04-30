@@ -9,7 +9,8 @@
 
   -  After that we decided on the must-have elements in these frames for resolving possible conflicts in the common frames.
 
-- Attended one more group meeting. We have brought together what we had and made a new labour of division for the mockups.
+- Attended one more group meeting.
+   -  We have brought together what we had and made a new labour of division for the mockups.
 
 -  Prepared 6 frames for my group(of 3)’s scenario, with Adobe Xd.
 

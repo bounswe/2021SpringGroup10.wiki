@@ -1,8 +1,8 @@
 # Meeting #12
 
 ## **Information**
-**Date:** 23.04.2021  
-**Time:** 11:00  
+**Date:** 27.04.2021  
+**Time:** 22:00  
 **Location:** Discord
 
 ## **Participants**

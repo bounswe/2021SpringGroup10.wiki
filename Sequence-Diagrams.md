@@ -7,3 +7,5 @@
 ![Sequence Diagram](https://user-images.githubusercontent.com/47863600/116738073-a4fe9d00-a9fa-11eb-8eb0-b3a14b3017ba.jpg)
 # Advanced Search
 ![AdvSearch](https://user-images.githubusercontent.com/47948423/116741673-16404f00-a9ff-11eb-9387-ff82329fcf36.png)
+# Create Post Type
+![UML sequence_ Create Post Type](https://user-images.githubusercontent.com/56367453/116743587-d038ba80-aa01-11eb-8095-5d193cffaa9f.png)

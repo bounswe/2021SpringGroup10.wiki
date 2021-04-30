@@ -9,3 +9,5 @@
 ![AdvSearch](https://user-images.githubusercontent.com/47948423/116741673-16404f00-a9ff-11eb-9387-ff82329fcf36.png)
 # Create Post Type
 ![UML sequence_ Create Post Type](https://user-images.githubusercontent.com/56367453/116743587-d038ba80-aa01-11eb-8095-5d193cffaa9f.png)
+# Block a member from community
+![Sequence diagram](https://user-images.githubusercontent.com/77738280/116745877-6968d080-aa04-11eb-9134-ca457acd385a.png)

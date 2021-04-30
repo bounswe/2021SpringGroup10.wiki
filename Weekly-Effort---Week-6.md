@@ -1,4 +1,4 @@
-###Duration: 10 hours
+ ### Duration: 10 hours
 
 - Attended 3 meetings in total, for Use Case and Class diagram.
    - In these meetings, we have filled the missing parts in the Use Case Diagram and created the Class Diagram from scratch.

@@ -51,8 +51,6 @@
   <summary>Week 6</summary>
 
   * [Meeting 6.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2312)
-  * [Meeting 6.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2313)
-  * [Meeting 6.3](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2314)
 </details>
 
 ## Communication Plan

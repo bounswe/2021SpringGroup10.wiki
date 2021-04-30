@@ -73,3 +73,22 @@ I've organized the meeting notes and enhanced the style of the sidebar of the wi
 **Type of work:** Reviewing and fixing small issues.
 
 </details>
+
+<details>
+<summary>Week 5-6</summary>
+
+__Task:__ Creating use case, class, and sequence diagrams.
+* This week we had 6 meetings to discuss these diagrams.
+* One of the meetings were with Suzan Hoca.
+* We showed her the work we done and heard her recommendations.
+* I could not attend one meeting because I was at hospital to support my mother.
+* We created the use case and class diagrams together with the team in those meetings.
+* I took the meeting notes.
+* We distributed the sequence diagrams and I created the sequence diagram of the scenario "creating post types".
+* I created an [issue](https://github.com/bounswe/2021SpringGroup10/issues/39) to update one mockup.
+* I've made some necessary changes on the class diagram and posted it into github page.
+
+**Duration:** We put a lot of effort this week. Each meeting lasted at least 2 hours. Learning how to create these diagrams also took some time. Creating sequence diagram was individual work and in my case it took 1 hour from me. Taking all the meeting notes and posting it on github took additional 1 hour.
+
+**Type of work:** Design
+</details>

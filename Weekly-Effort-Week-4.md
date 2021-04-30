@@ -1,3 +1,5 @@
+ ### Duration: 4 hours
+
 - Attended to the group meeting.
   -  In this meeting we have decided to divide labor among us, such that each group of 3 will have 1 scenario and groups should decide the necessary frames of their scenarios till the next group meeting.
 

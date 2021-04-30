@@ -1,4 +1,4 @@
-## Ekin Güngör
+ ### Duration: 3 hours
 
 * **Studied the description of the assigned project.**
   * I have marked each necessary word in the sentences, with a previously designed set of marks. Marks are like squares for user types, diamond frames for entity like objects, circles for some specific constraints, stars if there is an ambiguity about the corresponding word, and so on...

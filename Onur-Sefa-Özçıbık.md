@@ -99,3 +99,45 @@ Team gathered to divide the tasks into subgroups and review scenerios and needed
 Meeting with team members and subgroup members. Dividing and allocating the main task to subgroups. Deciding the details of the scenerio. Reviewing all scenerios and arranging a plan to create mockups syncronously. Creation of the mockups.
 
 </details>
+
+<details>
+  <summary>Week 5</summary>
+
+## Task
+
+#### Main Task:
+* Creation of [Use Cases](https://github.com/bounswe/2021SpringGroup10/wiki/use-case-diagram), [Class Diagrams](https://github.com/bounswe/2021SpringGroup10/wiki/Class-Diagram), and [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup10/wiki/Sequence-Diagrams)
+
+#### General Task:
+* Meeting with group members
+* Decision of Implementation Queue of the main task
+* Reviewing Sequence Diagrams
+* Meeting with Suzan Hoca
+* Taking notes about what we need to change about the past works like adding new classes or removeing fields
+* Updating Class Diagrams according to the Sequence diagrams
+* Updating the [Home Wiki Page](https://github.com/bounswe/2021SpringGroup10/wiki)
+
+### Documentation
+* In first meeting we decided the order of the implementation. We planned as follows: First, the use cases will be implemented. Second, the class diagrams will be arranged to use later in the sequence diagrams. Then, Sequence diagram will be implemented according to the class diagrams. After that, missing or errorneous parts of the Class diagrams will be detected and will be added. 
+
+* We saw that our knowledge is not enough for implementing the Use Cases. So that, we searched about more information seperately and hold another meeting to implement it together. Doing this job with all group members was important to us because it is the basis of the main  project and there should not be any missinterpretation among any team member. 
+
+* We hold another meeting to create Class Diagrams. Again we obtained knowledge seperately and come up with some ideas and implemented it as a team.
+
+* We met with Suzan Hoca to ensure if we are in the right path and is there any problem in our designs
+
+* We created Sequence Diagram subjects and divided it into the group members. I took the seqwuence about how a user creates a post according to the post types predifened by the community admin and the sequence which highlights the usage of a post.
+
+* Again we met as a team and reviewed the sequences. I took notes about how we should change the Class Diagram. Almost every sequence also has been changed minimally. 
+
+* We updated the Class Diagram accordingly.
+
+* I updated the Home Wiki Page.
+
+## Duration
+We took a lot of meetings as a team. If I am not wrong, we gathered 6 times and every meeting was approximately 2 hours long. Seperate jobs are minimal regarding to the team jobs. My work for implementing two Sequence Diagrams took me approximately one and a half hour. 
+
+## Type of Work
+Documentation and meetings was the main part of the work. Every subtopic included documentation and we inserted them in to our github repository. We hold meetings for almost every documentation phase and for every decision about the relation between the subtopics. Meeting with our instructor was also another work we had done. 
+
+</details>

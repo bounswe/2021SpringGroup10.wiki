@@ -3,3 +3,5 @@
 ![Sequence diagram](https://user-images.githubusercontent.com/56451956/116730547-4c76d200-a9f1-11eb-84bd-b6c6c6eb26dc.png)
 # Send Message
 ![Sequence diagram](https://user-images.githubusercontent.com/47897538/116731478-682ea800-a9f2-11eb-9df0-24b262b7438a.png)
+# Comment on A Post
+![Sequence Diagram](https://user-images.githubusercontent.com/47863600/116738073-a4fe9d00-a9fa-11eb-8eb0-b3a14b3017ba.jpg)

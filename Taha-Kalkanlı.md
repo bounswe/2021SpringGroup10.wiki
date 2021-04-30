@@ -33,3 +33,20 @@
 **Type of Work:** Discussion, mockup preparing.
 
 </details>
+
+<details>
+<summary>Week 5</summary>
+
+**Task:**
+* This week we organized 6 long meetings which I attended to all. We prepared use case diagram and part of the class diagram in these meetings, also we reviewed each other's efforts on sequence diagrams. 
+* I was assigned to finish the class diagram from where we were left off as a group. 
+* Instead of dividing the work on smaller groups we decided to take on the challenge as a group and participated to meetings all together. So this week was all about these long online meetings.
+* [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup10/wiki/Sequence-Diagrams)
+* [Class Diagram](https://github.com/bounswe/2021SpringGroup10/wiki/Class-Diagram)
+* [Use Case Diagram](https://github.com/bounswe/2021SpringGroup10/wiki/use-case-diagram)
+
+**Duration:** At least 20 hours (meetings included)
+
+**Type of Work:** Discussion, research about the UML diagrams, preparing the class diagram.
+
+</details>

@@ -5,3 +5,5 @@
 ![Sequence diagram](https://user-images.githubusercontent.com/47897538/116731478-682ea800-a9f2-11eb-9df0-24b262b7438a.png)
 # Comment On A Post
 ![Sequence Diagram](https://user-images.githubusercontent.com/47863600/116738073-a4fe9d00-a9fa-11eb-8eb0-b3a14b3017ba.jpg)
+# Advanced Search
+![AdvSearch](https://user-images.githubusercontent.com/47948423/116741673-16404f00-a9ff-11eb-9387-ff82329fcf36.png)

@@ -52,3 +52,34 @@ Software requirement elicitation and requirements validation
   Team meeting, scenario writing, and mockup design
 
 </details>
+<details>
+   <summary>Week5&6</summary>
+
+#### Main Task:
+Design: Sequence Diagram, Use Case Diagram, Class Diagram
+
+#### General Tasks:
+* Designing sequence, use case and class diagrams
+
+#### Documentation
+* This was an intense week for cmpe352!
+* We had 6 meetings as a team in total, they all took around 3 hours and tasks were too much for such a short term.
+* On our first meeting we developed an understanding of what is expected of us and had a brainstorm and discussed use case diagram.
+* On our 2nd and 3rd meetings we worked on class diagram.
+* 4th meeting was with Suzan Üsküdarlı. She helped us to clarify some of the ambiguity we had. We found out that there should be an advanced search functionality and recommendation feature. 
+* 5th and 6th meetings were focused on feedbacks from Suzan Hoca and sequence diagrams. Each of us has prepared a sequence diagram, we examined them all one by one and gave feedback to each other.
+
+
+[Sequence Diagrams](https://github.com/bounswe/2021SpringGroup10/wiki/Sequence-Diagrams) 
+[Use Case Diagram](https://github.com/bounswe/2021SpringGroup10/wiki/use-case-diagram)
+[Class Diagram](https://github.com/bounswe/2021SpringGroup10/wiki/Class-Diagram)
+
+[the issue I opened](https://github.com/bounswe/2021SpringGroup10/issues/42)
+
+#### Duration
+I spent 15 hours on these tasks this week!
+
+#### Type of Work
+  Team meetings, meeting with Suzan Hoca, Use case-Class-Sequence diagrams preparation.
+
+</details>

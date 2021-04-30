@@ -45,3 +45,4 @@
 * [Questions](https://github.com/bounswe/2021SpringGroup10/wiki/Questions)
 * [User Scenarios and Mockups](https://github.com/bounswe/2021SpringGroup10/wiki/User-Scenarios-and-Mockups)
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup10/wiki/Sequence-Diagrams)
+* [Use Case Diagram](https://github.com/bounswe/2021SpringGroup10/wiki/use-case-diagram)

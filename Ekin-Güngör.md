@@ -29,6 +29,8 @@ Hi, I'm Ekin. I am a junior Computer Engineering and Mathematics Double Major st
 
 [Weekly Effort - Week 4](https://github.com/bounswe/2021SpringGroup10/wiki/Weekly-Effort-Week-4)
 
+[Weekly Effort - Week 5](https://github.com/bounswe/2021SpringGroup10/wiki/Weekly-Effort-Week-5)
+
     
 </details>
 

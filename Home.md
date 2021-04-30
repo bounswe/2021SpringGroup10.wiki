@@ -39,6 +39,21 @@
   * [Meeting 4.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%238)
 
 </details>
+<details>
+  <summary>Week 5</summary>
+
+  * [Meeting 5.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%239)
+  * [Meeting 5.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%240)
+  * [Meeting 5.3](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%241)
+
+</details>
+<details>
+  <summary>Week 6</summary>
+
+  * [Meeting 6.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%242)
+  * [Meeting 6.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%243)
+  * [Meeting 6.3](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%244)
+</details>
 
 ## Communication Plan
 You can address our communication from [here](https://github.com/bounswe/2021SpringGroup10/wiki/Communication-Plan)

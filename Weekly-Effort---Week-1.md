@@ -1,3 +1,5 @@
+ ### Duration: 4 hours
+
 - Created my personal wiki page. [1]
   -I have added “About me” , “Experiences” and “Contact” sections.
 - Watched a suggested tutorial video, “Git For Ages 4 And Up”. [2] This was a very useful video for newbies, like me, in GitHub

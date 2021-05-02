@@ -143,7 +143,7 @@
 * **1.2.6.2.** System should provide community posts that users are registered.
 
 
-# <a name="2-non-functional-requirements"></a> 1. Non-Functional Requirements  
+# <a name="2-non-functional-requirements"></a> 2. Non-Functional Requirements  
 ## <a name="21-security"></a> 2.1. Security
 * **2.1.1** User passwords and messages shall be encrypted or hashed
 * **2.1.2** The system shall use https Protocol

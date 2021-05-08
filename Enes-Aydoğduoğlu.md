@@ -125,28 +125,34 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 <summary>Week 5 (20.04.2021-30.04.2021)</summary>
 ---
 **Task:**
+* Before the first group meeting, I looked at the diagrams of the older groups to understand format.
+* At the first we had a short meeting where we looked at the work of the old groups. We decided to 
+get together again after studying how the diagrams were prepared.
+* Before the second group meeting, I studied how diagram drawing tools are used and how diagrams 
+should be created.
+* We prepared the diagrams in other meetings we held. (In the Design Document, I briefly explained what we did in the meetings.)
+* I attended the PS (TT 78). Berkay and Taha showed user case and class diagrams to TA. We got feedback from the TA about the use case and class diagrams.
+* We had a meeting with Suzan Hoca about the diagrams and the project.
+* We determined the sequence diagrams that need to be created. We distributed them to the 
+group members. I prepared Search (community, user, post) diagram.
 
 ---
-**Duration:** 
+**Duration:** We held a lot of meetings this week. This week's tasks lasted 16-17 hours, including meetings.
 
 ---
 
-**Issues:**
+**Type of work:** Research, Discussion, Deciding, Documentation
 
 
 ---
-**Type of work:**
-
-
----
-**Conclusion:**
+**Conclusion:** We worked together to create the diagrams. So we held long hours of meetings. We prepared [Use Case Diagram](https://github.com/bounswe/2021SpringGroup10/wiki/use-case-diagram), [Class Diagram](https://github.com/bounswe/2021SpringGroup10/wiki/Class-Diagram) and [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup10/wiki/Sequence-Diagrams) this week.
 
 
 
 </details>
 
 <details>
-<summary>Week 5 (01.05.2021-09.05.2021)</summary>
+<summary>Week 6 (01.05.2021-09.05.2021)</summary>
 ---
 **Task:**
 

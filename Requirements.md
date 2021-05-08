@@ -118,7 +118,7 @@
 * **1.2.1.1.** System shall be able to recommend content and persons of interest.
 
 ### <a name="122-notification"></a> 1.2.2. Notification
-* **1.2.2.1.** Users subscribe to the post shall be notified with the developments on that post.
+* **1.2.2.1.** Users who turned on their notifications to a post shall be notified with the developments on that post.
 * **1.2.2.2.** App should provide notifications to the notification center of the mobile device.
 
 ### <a name="123-authorization"></a> 1.2.3. Authorization
@@ -133,9 +133,9 @@
 * **1.2.4.4.** Post histories of communities will be stored.
 
 ### <a name="125-searching-filtering"></a> 1.2.5. Searching/Filtering
-* **1.2.5.1.** Upon searching related people and posts shall be indexed.
+* **1.2.5.1.** Upon searching related communities, people and posts shall be indexed.
 * **1.2.5.2.** Upon searching, search history will be displayed.
-* **1.2.5.3.** Community Post Types shall be able to be filtered in Community Page.
+* **1.2.5.3.** Users shall be able to search and filter posts according to the specific post type and its fields.
 
 
 ### <a name="126-home-page"></a> 1.2.6. Home Page

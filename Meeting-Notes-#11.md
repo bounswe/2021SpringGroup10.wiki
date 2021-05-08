@@ -8,7 +8,6 @@
 ## **Participants**
 | Name     | Present          |
 | -------- | -------------- |
-| Safa Burak Altunel | :heavy_check_mark: |
 | Onur Sefa Özçıbık | :heavy_check_mark: |
 | Ekrem Gezgen | :heavy_check_mark: |
 | Ekin Güngör | :heavy_check_mark: |

@@ -230,29 +230,25 @@ necessary fields.
 
 ## Scenario with Mockups
 
-* She opened the app and scrolled down on the feed.
+* She opened the app and scrolled down on the feed. She only wanted to see community posts, so she chose community filtering option.
 
-![](https://user-images.githubusercontent.com/47863600/115297336-c347db80-a164-11eb-843f-ea9e739436bf.png)
-
-* She only wanted to see community posts, so she chose community filtering option.
-
-![](https://user-images.githubusercontent.com/47863600/115297344-c5aa3580-a164-11eb-91e1-91ef88908f3e.png)
+![](https://user-images.githubusercontent.com/47863600/117550501-69428380-b049-11eb-8816-e65f569f6343.png)
 
 * She saw #ESN Bogazici post on the feed and went to community's page by clicking on the community name above the post.
 
-![](https://user-images.githubusercontent.com/47863600/115297347-c642cc00-a164-11eb-9550-8c70cfa2aa01.png)
+![](https://user-images.githubusercontent.com/47863600/117550502-6c3d7400-b049-11eb-9682-7418dbd75c6a.png)
 
-* She wanted to find someone in her department but there was not any post related to Cmpe or posted by someone in the department in ESN Community. In order to find the department's community, she typed 'Bogazici Cmpe' in the search box.
+* She wanted to find someone in her department but there was not any post related to Cmpe or posted by someone in the department in ESN Community. In order to find the department's community, she clicked on the search button and typed 'Bogazici Cmpe' in the search box.
 
-![](https://user-images.githubusercontent.com/47863600/115297350-c773f900-a164-11eb-8008-a5aeb29b9c7b.png)
+![](https://user-images.githubusercontent.com/47863600/117550504-6cd60a80-b049-11eb-9fa0-be11349aeda4.png)
 
-* At first, user profiles appeared in the search page as default.
+* At first, user profiles appeared in the search page as default. Below the search history, she saw the filtering option just as on the feed for community and user profiles.
 
-![](https://user-images.githubusercontent.com/47863600/115297352-c773f900-a164-11eb-8ab4-e6cd704afac0.png)
+![](https://user-images.githubusercontent.com/47863600/117550505-6d6ea100-b049-11eb-9f26-28aebc869f6f.png)
 
-* Below the search history, she saw the filtering option just as on the feed for community and user profiles. She chose community filter and found Bogazici Cmpe Community.
+*  She chose community filter and found Bogazici Cmpe Community.
 
-![](https://user-images.githubusercontent.com/47863600/115297353-c80c8f80-a164-11eb-8b38-cc7dc64bf686.png)
+![](https://user-images.githubusercontent.com/47863600/117550506-6d6ea100-b049-11eb-8635-b48892ce608e.png)
 
 </details>
 

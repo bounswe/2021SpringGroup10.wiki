@@ -123,7 +123,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 
 <details>
 <summary>Week 5 (20.04.2021-30.04.2021)</summary>
----
+
 **Task:**
 
 * Before the first group meeting, I looked at the diagrams of the older groups to understand format.  
@@ -151,7 +151,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 
 <details>
 <summary>Week 6 (01.05.2021-09.05.2021)</summary>
----
+
 **Task:**
 
 ---

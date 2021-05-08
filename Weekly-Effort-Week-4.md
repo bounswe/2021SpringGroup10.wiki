@@ -14,7 +14,7 @@
 - Attended one more group meeting.
    -  We have brought together what we had and made a new labour of division for the mockups.
 
--  Prepared 6 frames for my group(of 3)’s scenario, with Adobe Xd.
+-  Prepared the mockup of the 3rd scenario, with Adobe Xd. Issue [#47](https://github.com/bounswe/2021SpringGroup10/issues/47)
 
 - Added these frames to the GitHub wiki page, created for the mockups.
 

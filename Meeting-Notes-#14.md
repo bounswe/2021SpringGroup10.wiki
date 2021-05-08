@@ -19,7 +19,7 @@
 | Taha Kalkanlı | :heavy_check_mark: |
 
 ## **Agenda**
-* Reviewing class diagram and use case diagrams.
+* Reviewing class diagram and sequence diagrams.
 * Applying the changes decided on the previous meeting
 
 ## **Decisions Taken**

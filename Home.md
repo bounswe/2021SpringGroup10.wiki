@@ -64,7 +64,7 @@ Also, associated questions can be inspected from [here](https://github.com/bouns
 The main scenarios a user might experience specified [here](https://github.com/bounswe/2021SpringGroup10/wiki/User-Scenarios-and-Mockups) with the mockups. 
 
 ## Diagrams
-[Use Cases](https://github.com/bounswe/2021SpringGroup10/wiki/use-case-diagram), [Class Diagrams](https://github.com/bounswe/2021SpringGroup10/wiki/Class-Diagram), and [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup10/wiki/Sequence-Diagrams) are can be reachable in our repository.
+[Use Cases](https://github.com/bounswe/2021SpringGroup10/wiki/use-case-diagram), [Class Diagrams](https://github.com/bounswe/2021SpringGroup10/wiki/Class-Diagram), and [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup10/wiki/Sequence-Diagrams) are available in our repository.
 
 ## Research Source
 [GitHub Repositories](https://github.com/bounswe/2021SpringGroup10/wiki/GitHub-Repositories)

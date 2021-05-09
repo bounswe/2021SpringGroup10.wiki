@@ -19,14 +19,23 @@
 | Taha Kalkanlı | :heavy_check_mark: |
 
 ## **Agenda**
-* Reviewing class diagram and use case diagrams.
-* Applying the changes decided on the previous meeting
+* Distributing tasks to prepare Milestone 1 Report.
 
 ## **Decisions Taken**
-* No decisions taken
+* Tasks will be distributed by drawing lots.
+* Duck racing is the method of drawing lots. See [duck racing](https://www.online-stopwatch.com/duck-race/)
+* Winner of the first race is assigned to the first task, then he/she will be eliminated from the race and new race begins to assign the next task.
+* [Here](https://drive.google.com/file/d/1KjnbkCHKkROtN3AJS5Z81P9fkwJ8i4lm/view?usp=sharing) is an example of one race.
+* Projectlibre will be used to prepare project plan.
 
 ## **Action Items**
 | Person     | Task        | Due Date |
 | ---------- | ----------- | -------- |
-| Safa | Posting the class diagram to the github page | 30.04.2021 |
-| Everyone | Posting the sequence diagram to the github page | 30.04.2021 |
+| Safa, Gülşah, Gökberk | Preparing project plan | 09.05.2021 |
+| Ekin | Preparing executive summary | 09.05.2021 |
+| Enes | Preparing and evaluating status of deliverables | 09.05.2021 |
+| Onur Sefa | Evaluating tools and processes used | 09.05.2021 |
+| Taha, Berkay | Reevaluating diagrams and requirements before final report | 09.05.2021 |
+| Onur Sefa | Preapring Responsibility Assignment Matrix | 09.05.2021 |
+| Everybody | Preparing summary of work done throughout the milestone 1 | 09.05.2021 |
+| Ekrem | Combining the parts created by team members and preparing the final milestone report | 09.05.2021 |

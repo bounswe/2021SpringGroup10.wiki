@@ -12,8 +12,8 @@
 # Block a member from community
 ![Sequence diagram](https://user-images.githubusercontent.com/77738280/116745877-6968d080-aa04-11eb-9134-ca457acd385a.png)
 # Create a Post According to a Post Type
-![done](https://user-images.githubusercontent.com/12373950/116747290-55be6980-aa06-11eb-9889-14df4c89b0b9.png)
+![done](https://user-images.githubusercontent.com/12373950/117582108-ff89ae80-b108-11eb-998f-f6ffb9ce715e.png)
 # Interact with a Post
-![part](https://user-images.githubusercontent.com/12373950/116747318-61119500-aa06-11eb-8fe4-b2b51cafa460.png)
+![part](https://user-images.githubusercontent.com/12373950/117582133-2b0c9900-b109-11eb-9a9c-47f438c5c0f7.png)
 # Create Community
 ![CreateCommunityDiagram](https://user-images.githubusercontent.com/56203332/116752419-39262f80-aa0e-11eb-8079-9527f6d0da8d.png)

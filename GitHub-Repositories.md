@@ -40,3 +40,13 @@ But it looks like the focus of the repo is on the image analogy part. So given a
 Scikit-learn is a free machine learning module used with Python. It includes simple and efficient tools for predictive data analysis, could be a better choice for simpler data analysis tasks. It is built on NumPy, SciPy and matplotlib. The main reasons it is highly preferred and widely used are it covers most standard machine learning tasks, it is backed by an international online community support, and has proper API documentation. It provides features as regression, dimensionality reduction, preprocessing, classification, clustering and model selection.
 
 *Gülşah Çilingiroğlu*
+
+# [Free-Programming-Books](https://github.com/EbookFoundation/free-programming-books)
+
+Free-Programming-Books repository has an amazing collection of resources that you can develop yourself in programming nicely.The repo doesn't just include free books; it offers much more than that. It contains sections for free online courses, interactive programming resources, problem sets and competitive programming, and podcasts and programming playgrounds. Another advantage of the repo is that the resources are not only in English. It is possible to find books in many languages, including Turkish. I also liked the categorization of books and other resources. We can easily access what we are looking for, the classification and linking processes are very well done.
+
+The part that can be criticized is that not much attention has been paid to the use of the issues. No labels were used while creating most issues.
+
+*Enes Aydoğduoğlu*
+
+

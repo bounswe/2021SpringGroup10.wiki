@@ -289,14 +289,18 @@ necessary fields.
 
 * She is on the community post types page in the Antalya Tennis Community. She clicks "+" button on the bottom right and the button navigates her to create post type page (1/2). On this page, there are default options to select. She selects the features that she wants it to be in the post type she will create.
 
-![WhatsApp Image 2021-04-20 at 18 13 05](https://user-images.githubusercontent.com/56203332/115449999-0fa62080-a224-11eb-85fa-9d46a6258405.jpeg)
+![](https://user-images.githubusercontent.com/47863600/117581430-60af8300-b105-11eb-86c8-721dae18c55c.png)
 
 * On the page (2/2), she customizes the features she has selected.
 
-![WhatsApp Image 2021-04-20 at 18 13 08](https://user-images.githubusercontent.com/56203332/115450022-1339a780-a224-11eb-8826-54391a134746.jpeg)
+![WhatsApp Image 2021-04-20 at 18 13 08](https://user-images.githubusercontent.com/47863600/117581432-6311dd00-b105-11eb-85e1-5141e0b69a1e.png)
+
+![WhatsApp Image 2021-04-20 at 18 13 08](https://user-images.githubusercontent.com/47863600/117581433-64430a00-b105-11eb-83ef-6545a19644e6.png)
 
 * She clicks "OK" button on the bottom right and the button navigates her to community post types page. There are 3 different post types, 2 are under default post types, and the one she has created, "tennis event", is under created post types.
 
-![WhatsApp Image 2021-04-20 at 18 15 53](https://user-images.githubusercontent.com/56203332/115450027-15036b00-a224-11eb-83d1-717c320c7fef.jpeg)
+![WhatsApp Image 2021-04-20 at 18 15 53](https://user-images.githubusercontent.com/47863600/117581434-64dba080-b105-11eb-83fc-5a510989ea51.png)
+
+![](https://user-images.githubusercontent.com/47863600/117581435-65743700-b105-11eb-860f-9abd818999dc.png)
 
 </details>

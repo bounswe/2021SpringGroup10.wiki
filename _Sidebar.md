@@ -34,7 +34,7 @@
 * __Week 7__
   * [Meeting #15 (06.05.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2315)
   * [Meeting #16 (07.05.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2316)
-  * [Meeting #17 (08.05.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2317)
+  * [Meeting #17 (09.05.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2317)
 
 ## 📚  **Researchs** 
 * [Favorite Github Repositories](https://github.com/bounswe/2021SpringGroup10/wiki/GitHub-Repositories)

@@ -6,7 +6,7 @@
 # Comment On A Post
 ![Untitled Diagram-11](https://user-images.githubusercontent.com/47863600/116789632-7a731980-aab8-11eb-8bc4-2f76b2f2365a.jpg)
 # Advanced Search
-![AdvSearch](https://user-images.githubusercontent.com/47948423/116741673-16404f00-a9ff-11eb-9387-ff82329fcf36.png)
+![advanced_search](https://user-images.githubusercontent.com/47948423/117578648-f7754300-b0f7-11eb-8a97-90eb317a561d.jpg)
 # Create Post Type
 ![createposttype](https://user-images.githubusercontent.com/56367453/117578625-e88e9080-b0f7-11eb-8b0d-b4877a99435e.png)
 # Block a member from community

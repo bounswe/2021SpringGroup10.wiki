@@ -49,4 +49,13 @@ The part that can be criticized is that not much attention has been paid to the 
 
 *Enes Aydoğduoğlu*
 
+# [Nest.js](https://github.com/nestjs/nest)
+*"A progressive Node.js framework for building efficient, reliable and scalable server-side applications."*
+
+Nest.js is a fast growing Node.js framework for backhand web-developing. I started coding with Nest.js during my summer internship. I have been part-time working there for 8 months now, using Nest.js. I don't know about favorite but I definitely spent lot of time in this repository.
+
+*Taha Kalkanli*
+
+
+
 

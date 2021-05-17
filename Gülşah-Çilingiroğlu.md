@@ -104,3 +104,31 @@ Discussion with group members.
 Documenting and discussing with scenario group.
 
 </details>
+
+---
+
+<details>
+  <summary>Week 5&6 (20.04.2021 - 02.05.2021)</summary>
+
+## Task
+
+* Designing use case, class and sequence diagrams. 
+* I studied how to design use case, class and sequence diagrams.
+* I attended the meeting where we designed the use case diagram with the group.
+* We had 2 meetings to create class diagram.
+* In order to resolve some issues about class diagram, we arranged a meeting with the instructor.
+* After the meeting with the instructor, we added advanced search functionality to our class diagram.
+* I designed a sequence diagram about creation a community.
+* We went through all the sequence diagrams at the last meeting and according to the sequence diagrams, we determined what should be changed in the class diagram.
+
+## Duration
+
+* We had 6 meetings including the one with the instructor, all of them lasted about 2-3 hours.
+
+* In addition to the meetings, I did research about uml designs, how to use Lucidchart in the design, went over previous year's works done. This was about 3-4 hours.
+
+## Type of Work
+
+Research, discussing, design.
+
+</details>

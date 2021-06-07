@@ -1,5 +1,7 @@
 Hi, I'm Ekrem Gezgen and a senior computer engineer student at Boğaziçi University.
 
+![pp](https://user-images.githubusercontent.com/47948423/121097645-fcafd580-c7fc-11eb-9596-4a0ec75836ad.jpg)
+
 You can contact me via [mail](mailto:gezgenekrem@icloud.com).
 
 

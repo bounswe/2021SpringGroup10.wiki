@@ -1,0 +1,24 @@
+ - 2.2: Discuss the items in 1.1, 1.2 and 1.3 in them member's Lessons_Learned wiki pages
+   - 1.1
+      - Group synergy was 
+      - Everybody tried to contribute in to the project.
+      - We listened everybody's ideas.
+      - Everybody was qualified in reasoning about the technical tasks.
+  
+   - 1.2
+     - Our time management could be better.
+     - Our project implementations and works were better than our documentation side.
+
+   - 1.3
+     - We could create a template code and folder structure then start implementing our part of code 
+     - Students should attend PS regularly.
+     - We need to do more interaction with our PA and professor.
+
+ - 2.3
+    - [Onur](https://github.com/bounswe/2021SpringGroup10/wiki/Lessons_learned_OnurSefaOzcibik)
+    - [Safa](https://github.com/bounswe/2021SpringGroup10/wiki/Lesssons_learned_Safa_Burak_Altunel)
+    - [Ekin](https://github.com/bounswe/2021SpringGroup10/wiki/Lessons_learned_EkinGüngör)
+    - [Ekrem](https://github.com/bounswe/2021SpringGroup10/wiki/Lessons_learned_-MuhammetEkremGezgen)
+    - [Enes](https://github.com/bounswe/2021SpringGroup10/wiki/Lessons_learned_EnesAydo%C4%9Fduo%C4%9Flu)
+
+

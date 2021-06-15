@@ -1,6 +1,6 @@
  - 2.2: Discuss the items in 1.1, 1.2 and 1.3 in them member's Lessons_Learned wiki pages
    - 1.1
-      - Group synergy was 
+      - Group synergy was nice, everybody was open to communication.
       - Everybody tried to contribute in to the project.
       - We listened everybody's ideas.
       - Everybody was qualified in reasoning about the technical tasks.

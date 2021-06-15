@@ -14,7 +14,7 @@
      - Students should attend PS regularly.
      - We need to do more interaction with our PA and professor.
 
- - 2.3
+ - 2.3 Individual Pages
     - [Onur](https://github.com/bounswe/2021SpringGroup10/wiki/Lessons_learned_OnurSefaOzcibik)
     - [Safa](https://github.com/bounswe/2021SpringGroup10/wiki/Lesssons_learned_Safa_Burak_Altunel)
     - [Ekin](https://github.com/bounswe/2021SpringGroup10/wiki/Lessons_learned_EkinGüngör)

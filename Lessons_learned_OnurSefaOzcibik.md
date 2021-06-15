@@ -12,7 +12,7 @@
 
 # Propose concrete actions
 * We need to make time management in the beginning of the every project for whole the project time scale. 
-* We need to do more interaction with our PA and professor.
+* We need to do more interaction with our TA and professor.
 
 # What I have learned
 * How to start a new project

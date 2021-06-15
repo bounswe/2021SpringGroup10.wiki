@@ -1,7 +1,8 @@
 # What went well
-* Everybody tried to join group meetings
-* Everybody tried to take some parts of the given project at that time
+* Everybody tried to join group meetings.
+* Everybody tried to take some parts of the given project at that time.
 * In our group we listened everybody and get everybody's idea before starting.
+* Our group managed the technical parts well.
 
 # What went wrong
 * Time management. Because, we tend to do everything in the last week.

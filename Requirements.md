@@ -145,30 +145,32 @@
 
 ### <a name="125-searching-filtering"></a> 1.2.5. Searching/Filtering
 * **1.2.5.1.** Upon searching related communities, people and posts shall be indexed.
-* **1.2.5.2.** Upon searching, search history will be displayed.
+* **1.2.5.2.** Upon searching, search history will be displayed. **[DELETED]**
 * **1.2.5.3.** Users shall be able to search and filter posts according to the specific post type and its fields.
 
 
 ### <a name="126-home-page"></a> 1.2.6. Home Page
 * **1.2.6.1.** System shall provide search bar, tabs and community posts.
-* **1.2.6.2.** System should provide community posts that users are registered.
+* **1.2.6.2.** System should provide community posts that users are registered and publicly posted contents of followed registered users.
 
 
 # <a name="2-non-functional-requirements"></a> 2. Non-Functional Requirements  
 ## <a name="21-security"></a> 2.1. Security
 * **2.1.1** User passwords and messages shall be encrypted or hashed
 * **2.1.2** The system shall use https Protocol
-* **2.1.3** Registration shall require either mobile or mail activation to avoid fake accounts and trolls
+* **2.1.3** Registration shall require either mobile or mail activation to avoid fake accounts and trolls. **[DELETED]**
 
 ### <a name="22-performance"></a> 2.2. Performance
-* **2.2.1.** ## users shall be supported
-* **2.2.2.** ## requests shall be responded
-* **2.2.3.** ## shall be the maximum response time
+* **2.2.1.** 2000 users shall be supported
+* **2.2.2.** 50 requests shall be responded in a second
+* **2.2.3.** 4 seconds shall be the maximum response time
 
 ### <a name="23-availability"></a> 2.3. Availability
 The product shall work as both:
 * Web application
 * Android app
+* **2.3.3.** The system should be available 95% of the time.
+* **2.3.4.** In the case of failure, the system should recover in at most 2 hours.
 
 ### <a name="24-standarts"></a> 2.4. Standarts
 * **2.4.1.** The system shall use the W3C activity stream standard 2.0 to implement subscriptions and notifications

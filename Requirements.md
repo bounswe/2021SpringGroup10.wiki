@@ -28,8 +28,6 @@
 * **Admin:** The main rulers of the application. This position is only for application developer team.
 * **Community:** A platform with some ideology around particular subject. It is the main communication channel to share created purposeful content. 
 * **Community Admin:** Superior manager of a community. This person manages all the data of the community and the community members
-* **Community Creator:** User who created a community. This user is able to modify his/her community and its members.
-* **Community Member:** User who joined to a community to experience or joy. The user can reach to the content of the community.
 * **Community Post Types:** Varios post types in a community, either created and customized by community creator or given default(text and event).
 * **Community Imperatives:** Compulsory fields that must take place in any of the community post types.
 * **Content:** Anything published in a Community.
@@ -44,8 +42,12 @@
 * **Manifest:** Introduction text of a user or a community to give brief explanation about themselves to other users.
 * **Non-Follower:** A user who does not follow the specified user.
 * **Post:** A content which has predefined structures to bring out some experience a user acquired or cumulate some knowledge.
+* **Privacy Level 1:** Community is public and user is not a member of community.
+* **Privacy Level 2:** Community is public and user is a member of community.
+* **Privacy Level 3:** Community is private and user is not a member of community.
+* **Privacy Level 4:** Community is private and user is a member of community.
 * **Profile Page:** A personal page for every other user to show personal data(profile picture, biography, subscribed communities and timeline) to other users.
-* **PSP (Purpose Spesific Post) Template:** Basic post template that could be configured to made a community default by creator for members to use. Provided by the system.
+* **PSP (Purpose Spesific Post) Template:** Basic post template that could be configured to made a community default by community admin for members to use. Provided by the system.
 * **Public Content:** Content which is visible to not only subscribers, but all users and guests.
 * **Subscription:** Action that a user can take. After the subscription, a user can reach all the content from subscribed community.
 * **Timeline:** Posts that a user post to a public community.
@@ -76,7 +78,7 @@
   * **1.1.4.1.1.** Registered users shall inherit the Guest users' requirements specified in requirement 1.1.3.
   * **1.1.4.1.2.** Registered users' profile section shall have profile picture, biography, subscribed communities and timeline.
   * **1.1.4.1.9.** Registered users shall be able to edit their profile page.
-  * **1.1.4.1.3.** Registered users should be able to show/hide their profile picture, biography and subscribed communities section on their profile page. 
+  * **1.1.4.1.3.** Registered users should be able to show/hide their profile picture, biography and subscribed communities section on their profile page. **[DELETED]**
   * **1.1.4.1.4.** Registered users shall be able to delete their profiles.
   * **1.1.4.1.5.** Registered users shall be able to subscribe to public communities.
   * **1.1.4.1.6.** Registered users shall be able to send request for subscribing private communities to the community admins.
@@ -85,27 +87,30 @@
   * **1.1.4.1.10.** Registered users should be able to send invitations to their friends. **[DELETED]**
   * **1.1.4.1.11.** Registered users shall be able to reset their password. The resetting process starts with a verification e-mail. **[DELETED]**
   * **1.1.4.1.12.** Registered users shall be able to report the content they find inappropriate or offensive.
-
-* <a name="1142-community-member"></a> **1.1.4.2. Community Member**  
-  * **1.1.4.2.1.** Community members should be able to contribute to content in a Community within the predetermined ranges that Community Creator has ruled:
-    * **1.1.4.2.1.1.** Creating Posts
-    * **1.1.4.2.1.2.** Interact with interactive fields of the post.
-    * **1.1.4.2.1.3.** Attending Events **[DELETED]**
-    * **1.1.4.2.1.3.** Commenting
-    * **1.1.4.2.1.4.** Hitting the like button
-    * **1.1.4.2.1.5.** Replying to comments
+  * **1.1.4.1.13.** Registered users shall be able to directly follow other registered users with public profile.
+  * **1.1.4.1.14.** Registered users shall be able to send request for following registered users with private profile.
+  * **1.1.4.1.15.** Registered users shall be able to unfollow a registered user.
+  * **1.1.4.1.16.** Registered users shall be able to accept or reject following requests.
     
-  * **1.1.4.2.2.** Community members shall be able to specify participation status to Events **[DELETED]**
-  * **1.1.4.2.3.** Community members shall be able to view Community Posts.
-  * **1.1.4.2.4.** Community members shall be able to view Community's other members.
-  * **1.1.4.2.5.** Community members shall be able to turn on notifications of posts published in the community.
+  * **1.1.4.2.1.** Registered users should be able to contribute to content in a Community within the predetermined ranges that Community Admin has ruled. (You can check the privacy levels (1,2,3,4) from glossary part.)):
+    * **1.1.4.2.1.1.** Creating Posts (2,4)
+    * **1.1.4.2.1.2.** Interact with interactive fields of the post.(1,2,4)
+    * **1.1.4.2.1.3.** Attending Events **[DELETED]**
+    * **1.1.4.2.1.3.** Commenting (1,2,4)
+    * **1.1.4.2.1.4.** Hitting the like button (1,2,4)
+    * **1.1.4.2.1.5.** Replying to comments (1,2,4)
+    
+  * **1.1.4.2.2.** Registered users shall be able to specify participation status to Events **[DELETED]**
+  * **1.1.4.2.3.** Registered users shall be able to view Community Posts. (1,2,4)
+  * **1.1.4.2.4.** Registered users shall be able to view Community's other members.(1,2,4)
+  * **1.1.4.2.5.** Registered users shall be able to turn on notifications of posts published in the community. (1,2,4)
 
 * <a name="1143-community-admin"></a> **1.1.4.3. Community Admin**
   * **1.1.4.3.1** Community admins shall inherit the Community Member's requirements specified in requirement 1.1.4.2.
   * **1.1.4.3.2.** Community Creator is the default Community Admin.
   * **1.1.4.3.3.** Community admins shall be able to give authorization to the Community members.
   * **1.1.4.3.4.** Community admins shall be able to set privacy option of the Community.
-  * **1.1.4.3.5.** Community admins shall be able to warn Community Members because of hazardous posts or events. **[DELETED]**
+  * **1.1.4.3.5.** Community admins shall be able to warn Community Members because of hazardous posts or events.
   * **1.1.4.3.6.** Community admins shall be able to remove Community Members from the Community.
   * **1.1.4.1.2.** Communities' profile section shall have community picture, manifest, subscribed members list and timeline.
   * **1.1.4.1.9.** Community admins shall be able to edit the Community's community picture and manifest.

@@ -59,14 +59,9 @@
 ### <a name="111-sign-up"></a> 1.1.1. Sign Up  
 * **1.1.1.1.** Users shall be able to start the sign up process by providing an user-name, e-mail and password. 
 * **1.1.1.2.** The user-name, e-mail and password shall be unique.
-* **1.1.1.2.** Users should be able to start the sign up process by using their Google accounts. **[DELETED]**
-* **1.1.1.3.** Users who initiated the sign up process shall be able to receive a verification e-mail. **[DELETED]**
-* **1.1.1.4.** Users who used Google account for sign up should be able to skip the verification step. **[DELETED]**
-* **1.1.1.5.** Users who verified their e-mail address shall select a user name for their profile to complete the sign up process. User name shall be unique. **[DELETED]**
 
 ### <a name="112-sign-in"></a> 1.1.2. Sign In  
 * **1.1.2.1.** Registered users shall be able to sign in via username/password or e-mail/password.
-* **1.1.2.2.** Registered users who signed up by their Google account should be able to sign in via their Google account. **[DELETED]**
 * **1.1.2.3.** Registered users who signed in shall be able to sign out successfully.
 
 ### <a name="113-guest-users"></a> 1.1.3. Guest Users  
@@ -78,14 +73,11 @@
   * **1.1.4.1.1.** Registered users shall inherit the Guest users' requirements specified in requirement 1.1.3.
   * **1.1.4.1.2.** Registered users' profile section shall have profile picture, biography, subscribed communities and timeline.
   * **1.1.4.1.9.** Registered users shall be able to edit their profile page.
-  * **1.1.4.1.3.** Registered users should be able to show/hide their profile picture, biography and subscribed communities section on their profile page. **[DELETED]**
   * **1.1.4.1.4.** Registered users shall be able to delete their profiles.
   * **1.1.4.1.5.** Registered users shall be able to subscribe to public communities.
   * **1.1.4.1.6.** Registered users shall be able to send request for subscribing private communities to the community admins.
   * **1.1.4.1.7.** Registered users shall be able to leave communities that they have subscribed before.
   * **1.1.4.1.7.** Registered users shall be able to send direct messages to other users.
-  * **1.1.4.1.10.** Registered users should be able to send invitations to their friends. **[DELETED]**
-  * **1.1.4.1.11.** Registered users shall be able to reset their password. The resetting process starts with a verification e-mail. **[DELETED]**
   * **1.1.4.1.12.** Registered users shall be able to report the content they find inappropriate or offensive.
   * **1.1.4.1.13.** Registered users shall be able to directly follow other registered users with public profile.
   * **1.1.4.1.14.** Registered users shall be able to send request for following registered users with private profile.
@@ -95,12 +87,10 @@
   * **1.1.4.2.1.** Registered users should be able to contribute to content in a Community within the predetermined ranges that Community Admin has ruled. (You can check the privacy levels (1,2,3,4) from glossary part.)):
     * **1.1.4.2.1.1.** Creating Posts (2,4)
     * **1.1.4.2.1.2.** Interact with interactive fields of the post.(1,2,4)
-    * **1.1.4.2.1.3.** Attending Events **[DELETED]**
     * **1.1.4.2.1.3.** Commenting (1,2,4)
     * **1.1.4.2.1.4.** Hitting the like button (1,2,4)
     * **1.1.4.2.1.5.** Replying to comments (1,2,4)
     
-  * **1.1.4.2.2.** Registered users shall be able to specify participation status to Events **[DELETED]**
   * **1.1.4.2.3.** Registered users shall be able to view Community Posts. (1,2,4)
   * **1.1.4.2.4.** Registered users shall be able to view Community's other members.(1,2,4)
   * **1.1.4.2.5.** Registered users shall be able to turn on notifications of posts published in the community. (1,2,4)
@@ -145,7 +135,6 @@
 
 ### <a name="125-searching-filtering"></a> 1.2.5. Searching/Filtering
 * **1.2.5.1.** Upon searching related communities, people and posts shall be indexed.
-* **1.2.5.2.** Upon searching, search history will be displayed. **[DELETED]**
 * **1.2.5.3.** Users shall be able to search and filter posts according to the specific post type and its fields.
 
 
@@ -158,7 +147,6 @@
 ## <a name="21-security"></a> 2.1. Security
 * **2.1.1** User passwords and messages shall be encrypted or hashed
 * **2.1.2** The system shall use https Protocol
-* **2.1.3** Registration shall require either mobile or mail activation to avoid fake accounts and trolls. **[DELETED]**
 
 ### <a name="22-performance"></a> 2.2. Performance
 * **2.2.1.** 2000 users shall be supported

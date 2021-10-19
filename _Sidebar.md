@@ -11,31 +11,34 @@
 
 
 ## 📝 **Meeting Notes** 
-* __Week 1__
-  * [Meeting #1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%231)
-  * [Meeting #2 (28.03.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%232)
-* __Week 2__
-  * [Meeting #3 (30.03.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%233)
-  * [Meeting #4 (04.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%234)
-* __Week 3__
-  * [Meeting #5 (07.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%235)
-  * [Meeting #6 (11.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%236)
-* __Week 4__
-  * [Meeting #7 (14.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%237)
-  * [Meeting #8 (17.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%238)
-* __Week 5__
-  * [Meeting #9 (23.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%239)
-  * [Meeting #10 (24.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2310)
-  * [Meeting #11 (25.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2311)
-* __Week 6__
-  * [Meeting #12 (27.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2312)
-  * [Meeting #13 (28.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2313)
-  * [Meeting #14 (30.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2314)
-* __Week 7__
-  * [Meeting #15 (06.05.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2315)
-  * [Meeting #16 (07.05.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2316)
-  * [Meeting #17 (09.05.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2317)
+* **CMPE 352**
+  * __Week 1__
+    * [Meeting #1 (26.03.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%231)
+    * [Meeting #2 (28.03.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%232)
+  * __Week 2__
+    * [Meeting #3 (30.03.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%233)
+    * [Meeting #4 (04.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%234)
+  * __Week 3__
+    * [Meeting #5 (07.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%235)
+    * [Meeting #6 (11.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%236)
+  * __Week 4__
+    * [Meeting #7 (14.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%237)
+    * [Meeting #8 (17.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%238)
+  * __Week 5__
+    * [Meeting #9 (23.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%239)
+    * [Meeting #10 (24.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2310)
+    * [Meeting #11 (25.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2311)
+  * __Week 6__
+    * [Meeting #12 (27.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2312)
+    * [Meeting #13 (28.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2313)
+    * [Meeting #14 (30.04.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2314)
+  * __Week 7__
+    * [Meeting #15 (06.05.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2315)
+    * [Meeting #16 (07.05.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2316)
+    * [Meeting #17 (09.05.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2317)
 
+* **CMPE 451**
+  * [Meeting #2 (19.10.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-19.10.2021)
 ## 📚  **Researchs** 
 * [Favorite Github Repositories](https://github.com/bounswe/2021SpringGroup10/wiki/GitHub-Repositories)
 * [Git Study Resources](https://github.com/bounswe/2021SpringGroup10/wiki/Git-Study)

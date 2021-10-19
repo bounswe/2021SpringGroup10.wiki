@@ -2,7 +2,7 @@ Hi!
 I am Gülşah and I am a junior computer engineering student at Bogazici University.
 
 You can contact me via:
-* GitHub: gulsahc
+* [GitHub](https://github.com/gulsahc)
 * cilingiroglugulsah@gmail.com
 * gulsah.cilingiroglu@boun.edu.tr
 * [Linkedin](https://www.linkedin.com/in/gülşah-çilingiroğlu-782119153/)

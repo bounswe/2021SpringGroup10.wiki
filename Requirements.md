@@ -7,8 +7,7 @@
      * [1.1.3. Guest Users](#113-guest-users)
      * [1.1.4. Registered Users](#114-registered-users)
        * [1.1.4.1. Common Features](#1141-common-features)
-       * [1.1.4.2. Community Member](#1142-community-member)
-       * [1.1.4.3. Community Admin](#1143-community-admin)
+       * [1.1.4.2. Community Admin](#1142-community-admin)
    * [1.2. System Requirements](#12-system-requirements)
      * [1.2.1. Recommendation](#121-recommendation)
      * [1.2.2. Notification](#122-notification)
@@ -27,12 +26,13 @@
 # <a name="glossary"></a> Glossary  
 * **Admin:** The main rulers of the application. This position is only for application developer team.
 * **Community:** A platform with some ideology around particular subject. It is the main communication channel to share created purposeful content. 
-* **Community Admin:** Superior manager of a community. This person manages all the data of the community and the community members
+* **Community Admin:** Superior manager of a community. This person manages all the data of the community and the community members.
+* **Community Creation Page:** 
 * **Community Imperatives:** Compulsory fields that must take place in any of the community post types.
 * **Community Post Types:** Varios post types in a community, either created and customized by community creator or given default(text and event).
 * **Community Profile Page:** A dedicated page for every other community to show profile picture, manifest, list of subscribers, and timeline to users.
 * **Content:** Anything published in a Community.
-* **Default Posts:** "Community Post Types" that exist without the effort of community creator, upon a creation of a community. Text and Event.
+* **Default Post Types:** "Community Post Types" that exist without the effort of community creator, upon a creation of a community. Text and Event.
 * **Direct Message:** Communication style that allows two users to chat privately.
 * **Engaging discussion:** Replying a comment.
 * **Event:** A content which is an invitation and announcement for some activities.
@@ -40,10 +40,12 @@
 * **Follower:** A user who wants to see some other users content. To be a Follower, the user should be approved by the aimed user.
 * **Guest User:** Person who is not registered to the application. This person still can use the application with some restrictions. 
 * **Interactive fields:** Poll and Participation fields.
+* **Main Feed:** A Registered User Spesific page which shows posts of followed users and subscribed communities.
 * **Manifest:** Introduction text of a user or a community to give brief explanation about themselves to other users.
 * **Non-Follower:** A user who does not follow the specified user.
 * **Notification Center:** A page which accumulates recieved notifications regarding to a registered user.
 * **Post:** A content which has predefined structures to bring out some experience a user acquired or cumulate some knowledge.
+* **Post Type Creation Page:** A page which is used to create new post types from given **fields** as a part of **community profile page**.
 * **Privacy Level 1:** Community is public and user is not a member of community.
 * **Privacy Level 2:** Community is public and user is a member of community.
 * **Privacy Level 3:** Community is private and user is not a member of community.
@@ -51,6 +53,7 @@
 * **Profile Page:** A personal page for every other user to show personal data(profile picture, biography, subscribed communities and timeline) to other users.
 * **PSP (Purpose Spesific Post) Template:** Basic post template that could be configured to made a community default by community admin for members to use. Provided by the system.
 * **Public Content:** Content which is visible to not only subscribers, but all users and guests.
+* **Search Bar:** The bar that enables users to search for communities and registered users.
 * **Subscription:** Action that a user can take. After the subscription, a user can reach all the content from subscribed community.
 * **Timeline:** Posts that a user post to a public community.
 * **Turning on notifications of a post:** The action of receiving notifications about any interactions related to the post.
@@ -83,37 +86,38 @@
   * **1.1.4.1.9.** Registered users shall be able to send request for following registered users with private profile from their **profile page**.
   * **1.1.4.1.10.** Registered users shall be able to unfollow a registered user from their **profile page**.
   * **1.1.4.1.11.** Registered users shall be able to accept or reject following requests from the **notification center**.
-  * **1.1.4.1.12.** Registered users should be able to contribute to content in a Community within the predetermined ranges that Community Admin has ruled. (You can check the privacy levels (1,2,3,4) from glossary part.)):
-  * **1.1.4.2.1.1.** Creating Posts (2,4)
-  * **1.1.4.2.1.2.** Interact with interactive fields of the post.(1,2,4)
-  * **1.1.4.2.1.3.** Commenting (1,2,4)
-  * **1.1.4.2.1.4.** Hitting the like button (1,2,4)
-  * **1.1.4.2.1.5.** Replying to comments (1,2,4)
-    
-  * **1.1.4.2.3.** Registered users shall be able to view Community Posts. (1,2,4)
-  * **1.1.4.2.4.** Registered users shall be able to view Community's other members.(1,2,4)
-  * **1.1.4.2.5.** Registered users shall be able to turn on notifications of posts published in the community. (1,2,4)
+  * **1.1.4.1.12.** Registered users should be able to contribute to content in a Community within the predetermined ranges that **Community Admin** has ruled. (You can check the privacy levels (1,2,3,4) from glossary part.)):
+    * **1.1.4.1.12.1.** Creating Posts from the **community profile page** via using a post type from **community post types**. (2,4)
+    * **1.1.4.1.12.2.** Interact with **interactive fields** of the post from post. (1,2,4)
+    * **1.1.4.1.12.3.** Commenting posts from post. (1,2,4)
+    * **1.1.4.1.12.4.** Hitting the like button whichin the post. (1,2,4)
+    * **1.1.4.1.12.5.** Replying to comments from the post. (1,2,4)
+    * **1.1.4.1.12.6.** View Community Posts from **timelines** and **main feed**. (1,2,4)
+    * **1.1.4.1.12.7.** View Community's other members from the **community profile page**. (1,2,4)
+    * **1.1.4.1.12.8.** Registered users shall be able to turn on notifications of posts published in the community from the post. (1,2,4)
+  * **1.1.4.1.13.** Registered users shall be able to set privacy option of the Community they create in the community creation process from **community creation page**.
+  * **1.1.4.1.14.** Registered users shall be able to set community profile photo in the community creation process from **community creation page**.
+  * **1.1.4.1.15.** Registered users shall be able to set **manifest** in the community creation process from **community creation page**.
+  * **1.1.4.1.16.** Registered users shall be able to search and filter posts according to the specific post type and its fields in the "main feed".
 
-* <a name="1143-community-admin"></a> **1.1.4.3. Community Admin**
-  * **1.1.4.3.1** Community admins shall inherit the Community Member's requirements specified in requirement 1.1.4.2.
-  * **1.1.4.3.2.** Community Creator is the default Community Admin.
-  * **1.1.4.3.3.** Community admins shall be able to give authorization to the Community members.
-  * **1.1.4.3.4.** Community admins shall be able to set privacy option of the Community.
-  * **1.1.4.3.5.** Community admins shall be able to warn Community Members because of hazardous posts or events.
-  * **1.1.4.3.6.** Community admins shall be able to remove Community Members from the Community.
-  * **1.1.4.1.2.** Communities' profile section shall have community picture, manifest, subscribed members list and timeline.
-  * **1.1.4.1.9.** Community admins shall be able to edit the Community's community picture and manifest.
-  * **1.1.4.3.9.** Community admins shall be able to close the Community.
-  * **1.1.4.2.1.** Community admins shall be able to create post types using these fields:
-    * **1.1.4.2.1.1.** Plain text field.
-    * **1.1.4.2.1.2.** Numerical field.
-    * **1.1.4.2.1.3.** Photo field.
-    * **1.1.4.2.1.4.** Date-time field.
-    * **1.1.4.2.1.5.** Location field.
-    * **1.1.4.2.1.6.** Price field.
-    * **1.1.4.2.1.7.** Participation field.
-    * **1.1.4.2.1.8.** Document field.
-    * **1.1.4.2.1.9.** Poll field.
+
+* <a name="1142-community-admin"></a> **1.1.4.2. Community Admin**
+  * **1.1.4.2.1.** Community admins shall inherit the Registered User's requirements specified in requirement part 1.1.4.1.
+  * **1.1.4.2.2.** Community admins shall be able to set another subscriber of the community as a community admin from the community's subscriber list.
+  * **1.1.4.2.3.** Community admins shall be able to warn Community Members because of hazardous posts from the post.
+  * **1.1.4.2.4.** Community admins shall be able to remove Community Members from the Community from the community's subscriber list.
+  * **1.1.4.2.5.** Community admins shall be able to edit the Community's community picture from the **community profile page**.
+  * **1.1.4.2.6.** Community admins shall be able to edit the Community's community **manifest** from the **community profile page**.
+  * **1.1.4.2.7.** Community admins shall be able to create post types using these fields from the **post type creation page**:
+    * **1.1.4.2.7.1.** Plain text field.
+    * **1.1.4.2.7.2.** Numerical field.
+    * **1.1.4.2.7.3.** Photo field.
+    * **1.1.4.2.7.4.** Date-time field.
+    * **1.1.4.2.7.5.** Location field.
+    * **1.1.4.2.7.6.** Price field.
+    * **1.1.4.2.7.7.** Participation field.
+    * **1.1.4.2.7.8.** Document field.
+    * **1.1.4.2.7.9.** Poll field.
 
 
 ## <a name="12-system-requirements"></a> 1.2. System Requirements  
@@ -125,17 +129,18 @@
 * **1.2.2.2.** App should provide notifications to the notification center of the mobile device.
 
 ### <a name="123-authorization"></a> 1.2.3. Authorization
-* **1.2.3.1.** Users who accept the invitations shall re-authorized.
-* **1.2.3.2.** Users removed from the community will be re-authorized according to the communities privacy options.
-* **1.2.3.3.** According to the community privacy options users having the right to see the posts shall be authorized accordingly.
+* **1.2.3.1.** The privacy levels of users who accept the invitations from community admins shall be set accordingly.
+* **1.2.3.2.** The privacy levels of users who removed from the community will be set accordingly.
+* **1.2.3.3.** The privacy levels of users will be set according to the privacy option of the community.
 
 ### <a name="124-community"></a> 1.2.4. Community
 * **1.2.4.1.** Post histories of communities will be stored.
+* **1.2.4.2.** Community creator is the default **Community Admin**.
+* **1.2.4.3.** Communities' profile page shall have community picture, manifest, subscribed members list and timeline. 
+* **1.2.4.4.** Communities have default post types named as **default post types**
 
 ### <a name="125-searching-filtering"></a> 1.2.5. Searching/Filtering
-* **1.2.5.1.** Upon searching related communities, people and posts shall be indexed.
-* **1.2.5.3.** Users shall be able to search and filter posts according to the specific post type and its fields.
-
+* **1.2.5.1.** Upon searching related communities, people and posts shall be indexed under the **search bar**.
 
 ### <a name="126-home-page"></a> 1.2.6. Home Page
 * **1.2.6.1.** System shall provide search bar, tabs and community posts.

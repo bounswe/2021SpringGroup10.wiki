@@ -16,6 +16,7 @@
      * [1.2.4. Community](#124-community)
      * [1.2.5. Searching/Filtering](#125-searching-filtering)
      * [1.2.6. Home Page](#126-home-page)
+     * [1.2.7. Registered User](#127-registered-user)
  * [2. Non-Functional Requirements](#2-non-functional-requirements)
    * [2.1. Security](#21-security)
    * [2.2. Performance](#22-performance)
@@ -24,12 +25,12 @@
    * [2.5. Privacy](#25-privacy)
 
 # <a name="glossary"></a> Glossary  
-* **Accessible:** Community/Profile that appearing in search results.
 * **Admin:** The main rulers of the application. This position is only for application developer team.
 * **Community:** A platform with some ideology around particular subject. It is the main communication channel to share created purposeful content. 
 * **Community Admin:** Superior manager of a community. This person manages all the data of the community and the community members
-* **Community Post Types:** Varios post types in a community, either created and customized by community creator or given default(text and event).
 * **Community Imperatives:** Compulsory fields that must take place in any of the community post types.
+* **Community Post Types:** Varios post types in a community, either created and customized by community creator or given default(text and event).
+* **Community Profile Page:** A dedicated page for every other community to show profile picture, manifest, list of subscribers, and timeline to users.
 * **Content:** Anything published in a Community.
 * **Default Posts:** "Community Post Types" that exist without the effort of community creator, upon a creation of a community. Text and Event.
 * **Direct Message:** Communication style that allows two users to chat privately.
@@ -41,6 +42,7 @@
 * **Interactive fields:** Poll and Participation fields.
 * **Manifest:** Introduction text of a user or a community to give brief explanation about themselves to other users.
 * **Non-Follower:** A user who does not follow the specified user.
+* **Notification Center:** A page which accumulates recieved notifications regarding to a registered user.
 * **Post:** A content which has predefined structures to bring out some experience a user acquired or cumulate some knowledge.
 * **Privacy Level 1:** Community is public and user is not a member of community.
 * **Privacy Level 2:** Community is public and user is a member of community.
@@ -57,39 +59,36 @@
 # <a name="1-functional-requirements"></a> 1. Functional Requirements  
 ## <a name="11-user-requirements"></a> 1.1. User Requirements  
 ### <a name="111-sign-up"></a> 1.1.1. Sign Up  
-* **1.1.1.1.** Users shall be able to start the sign up process by providing an user-name, e-mail and password. 
-* **1.1.1.2.** The user-name, e-mail and password shall be unique.
+* **1.1.1.1.** Users shall be able to start the sign up process by providing an user-name, e-mail and password in the sign up page. 
+* **1.1.1.2.** The user shall provide unique user-name and e-mail in the sign up process. [NON FUNCTIONAL]
 
 ### <a name="112-sign-in"></a> 1.1.2. Sign In  
-* **1.1.2.1.** Registered users shall be able to sign in via username/password or e-mail/password.
-* **1.1.2.3.** Registered users who signed in shall be able to sign out successfully.
+* **1.1.2.1.** Registered users shall be able to sign in via username/password or e-mail/password in the sign in page.
+* **1.1.2.2.** Registered users who signed in shall be able to sign out successfully when log out button clicked by registered user.
 
 ### <a name="113-guest-users"></a> 1.1.3. Guest Users  
-* **1.1.3.1.** Guest users shall be able to search for **accessible** communities and profiles.
+* **1.1.3.1.** Guest users shall be able to search for communities and profiles.
 * **1.1.3.2.** Guest users shall be able to view the **public content** of communities and profiles.
 
 ### <a name="114-registered-users"></a> 1.1.4. Registered Users  
 * <a name="1141-common-features"></a> **1.1.4.1. Common Features**  
   * **1.1.4.1.1.** Registered users shall inherit the Guest users' requirements specified in requirement 1.1.3.
-  * **1.1.4.1.2.** Registered users' profile section shall have profile picture, biography, subscribed communities and timeline.
-  * **1.1.4.1.9.** Registered users shall be able to edit their profile page.
-  * **1.1.4.1.4.** Registered users shall be able to delete their profiles.
-  * **1.1.4.1.5.** Registered users shall be able to subscribe to public communities.
-  * **1.1.4.1.6.** Registered users shall be able to send request for subscribing private communities to the community admins.
-  * **1.1.4.1.7.** Registered users shall be able to leave communities that they have subscribed before.
-  * **1.1.4.1.7.** Registered users shall be able to send direct messages to other users.
-  * **1.1.4.1.12.** Registered users shall be able to report the content they find inappropriate or offensive.
-  * **1.1.4.1.13.** Registered users shall be able to directly follow other registered users with public profile.
-  * **1.1.4.1.14.** Registered users shall be able to send request for following registered users with private profile.
-  * **1.1.4.1.15.** Registered users shall be able to unfollow a registered user.
-  * **1.1.4.1.16.** Registered users shall be able to accept or reject following requests.
-    
-  * **1.1.4.2.1.** Registered users should be able to contribute to content in a Community within the predetermined ranges that Community Admin has ruled. (You can check the privacy levels (1,2,3,4) from glossary part.)):
-    * **1.1.4.2.1.1.** Creating Posts (2,4)
-    * **1.1.4.2.1.2.** Interact with interactive fields of the post.(1,2,4)
-    * **1.1.4.2.1.3.** Commenting (1,2,4)
-    * **1.1.4.2.1.4.** Hitting the like button (1,2,4)
-    * **1.1.4.2.1.5.** Replying to comments (1,2,4)
+  * **1.1.4.1.2.** Registered users' **profile page** shall have profile picture, biography, list of subscribed communities and timeline.
+  * **1.1.4.1.3.** Registered users shall be able to change their profile picture from their **profile page**.
+  * **1.1.4.1.4.** Registered users shall be able to subscribe to public communities from the **community page**.
+  * **1.1.4.1.5.** Registered users shall be able to send request to the community admins for subscribing private communities from the **community page**.
+  * **1.1.4.1.6.** Registered users shall be able to leave communities that they have subscribed before from the **community page**.
+  * **1.1.4.1.7.** Registered users shall be able to report the content they find inappropriate or offensive from the **post**.
+  * **1.1.4.1.8.** Registered users shall be able to directly follow other registered users with public profile from their **profile page**.
+  * **1.1.4.1.9.** Registered users shall be able to send request for following registered users with private profile from their **profile page**.
+  * **1.1.4.1.10.** Registered users shall be able to unfollow a registered user from their **profile page**.
+  * **1.1.4.1.11.** Registered users shall be able to accept or reject following requests from the **notification center**.
+  * **1.1.4.1.12.** Registered users should be able to contribute to content in a Community within the predetermined ranges that Community Admin has ruled. (You can check the privacy levels (1,2,3,4) from glossary part.)):
+  * **1.1.4.2.1.1.** Creating Posts (2,4)
+  * **1.1.4.2.1.2.** Interact with interactive fields of the post.(1,2,4)
+  * **1.1.4.2.1.3.** Commenting (1,2,4)
+  * **1.1.4.2.1.4.** Hitting the like button (1,2,4)
+  * **1.1.4.2.1.5.** Replying to comments (1,2,4)
     
   * **1.1.4.2.3.** Registered users shall be able to view Community Posts. (1,2,4)
   * **1.1.4.2.4.** Registered users shall be able to view Community's other members.(1,2,4)
@@ -142,6 +141,8 @@
 * **1.2.6.1.** System shall provide search bar, tabs and community posts.
 * **1.2.6.2.** System should provide community posts that users are registered and publicly posted contents of followed registered users.
 
+### <a name="127-registered-user"></a> 1.2.7. Registered User
+* **1.2.7.1.** Registered users' **profile page** should have default profile picture and empty biography when a user have signed up.
 
 # <a name="2-non-functional-requirements"></a> 2. Non-Functional Requirements  
 ## <a name="21-security"></a> 2.1. Security

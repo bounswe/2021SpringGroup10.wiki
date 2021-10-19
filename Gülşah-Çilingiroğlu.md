@@ -8,6 +8,8 @@ You can contact me via:
 
 # Weekly Efforts
 <details>
+ <summary>CMPE 352</summary>
+<details>
   <summary>Week 1 (26.03.2021 - 29.03.2021)</summary>
 
 ## Task
@@ -130,5 +132,11 @@ Documenting and discussing with scenario group.
 ## Type of Work
 
 Research, discussing, design.
+
+</details>
+</details>
+
+<details>
+ <summary>CMPE 451</summary>
 
 </details>

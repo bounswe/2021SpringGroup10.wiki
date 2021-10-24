@@ -14,7 +14,7 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 * [gmail](mailto:enesaydogduoglu1999@gmail.com)
 * [boun-mail](mailto:enes.aydogduoglu@boun.edu.tr)
 
-# Time Tracking
+# Time Tracking (CMPE 352)
 
 <details>
 <summary>Week 1</summary>
@@ -171,4 +171,30 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 
 
 
+</details>
+
+# Time Tracking (CMPE 451)
+
+<details>
+<summary>Week 1-2</summary>
+
+---
+**Task:**
+
+
+
+---
+**Duration:** 
+
+---
+**Issues:**
+
+
+---
+**Type of work:** 
+
+---
+**Conclusion:** 
+
+---
 </details>

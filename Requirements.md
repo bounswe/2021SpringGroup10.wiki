@@ -99,7 +99,6 @@
   * **1.1.4.1.15.** Registered users shall be able to set **manifest** in the community creation process from **community creation page**.
   * **1.1.4.1.16.** Registered users shall be able to search and filter posts according to the specific post type and its fields in the "main feed".
 
-
 * <a name="1142-community-admin"></a> **1.1.4.2. Community Admin**
   * **1.1.4.2.1.** Community admins shall inherit the Registered User's requirements specified in requirement part 1.1.4.1.
   * **1.1.4.2.2.** Community admins shall be able to set another subscriber of the community as a community admin from the community's subscriber list.

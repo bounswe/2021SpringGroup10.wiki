@@ -1,8 +1,6 @@
 
 # Search(Community,User,Post)
 ![Sequence diagram](https://user-images.githubusercontent.com/56451956/116730547-4c76d200-a9f1-11eb-84bd-b6c6c6eb26dc.png)
-# Send Message
-![Sequence diagram](https://user-images.githubusercontent.com/47897538/116731478-682ea800-a9f2-11eb-9df0-24b262b7438a.png)
 # Comment On A Post
 ![Untitled Diagram-11](https://user-images.githubusercontent.com/47863600/116789632-7a731980-aab8-11eb-8bc4-2f76b2f2365a.jpg)
 # Advanced Search

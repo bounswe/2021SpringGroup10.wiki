@@ -109,14 +109,13 @@
   * **1.1.4.2.6.** Community admins shall be able to edit the Community's community **manifest** from the **community profile page**.
   * **1.1.4.2.7.** Community admins shall be able to create post types using these fields from the **post type creation page**:
     * **1.1.4.2.7.1.** Plain text field.
-    * **1.1.4.2.7.2.** Numerical field.
-    * **1.1.4.2.7.3.** Photo field.
-    * **1.1.4.2.7.4.** Date-time field.
-    * **1.1.4.2.7.5.** Location field.
-    * **1.1.4.2.7.6.** Price field.
-    * **1.1.4.2.7.7.** Participation field.
-    * **1.1.4.2.7.8.** Document field.
-    * **1.1.4.2.7.9.** Poll field.
+    * **1.1.4.2.7.2.** Photo field.
+    * **1.1.4.2.7.3.** Date-time field.
+    * **1.1.4.2.7.4.** Location field.
+    * **1.1.4.2.7.5.** Price field.
+    * **1.1.4.2.7.6.** Participation field.
+    * **1.1.4.2.7.7.** Document field.
+    * **1.1.4.2.7.8.** Poll field.
 
 
 ## <a name="12-system-requirements"></a> 1.2. System Requirements  

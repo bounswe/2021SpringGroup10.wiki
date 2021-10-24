@@ -33,7 +33,6 @@
 * **Community Profile Page:** A dedicated page for every other community to show profile picture, manifest, list of subscribers, and timeline to users.
 * **Content:** Anything published in a Community.
 * **Default Post Types:** "Community Post Types" that exist without the effort of community creator, upon a creation of a community. Text and Event.
-* **Direct Message:** Communication style that allows two users to chat privately.
 * **Engaging discussion:** Replying a comment.
 * **Event:** A content which is an invitation and announcement for some activities.
 * **Field:** A single piece of information that is part of a post or a template.
@@ -151,7 +150,7 @@
 
 # <a name="2-non-functional-requirements"></a> 2. Non-Functional Requirements  
 ## <a name="21-security"></a> 2.1. Security
-* **2.1.1** User passwords and messages shall be encrypted or hashed
+* **2.1.1** User passwords shall be encrypted or hashed
 * **2.1.2** The system shall use https Protocol
 
 ### <a name="22-performance"></a> 2.2. Performance

@@ -12,6 +12,6 @@
 # Create a Post According to a Post Type
 ![UpdatedCreateAPostAccordingToAPostType](https://user-images.githubusercontent.com/12373950/138768246-14a3929d-3cc4-4214-942f-90c57ecda5a8.png)
 # Interact with a Post
-![part](https://user-images.githubusercontent.com/12373950/117582133-2b0c9900-b109-11eb-9a9c-47f438c5c0f7.png)
+![updated_participate](https://user-images.githubusercontent.com/12373950/138768832-163817c2-0646-4b4b-98c9-78051749cc50.png)
 # Create Community
 ![CreateCommunityDiagram](https://user-images.githubusercontent.com/56203332/116752419-39262f80-aa0e-11eb-8079-9527f6d0da8d.png)

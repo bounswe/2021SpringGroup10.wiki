@@ -35,7 +35,6 @@
   * __Week 7__
     * [Meeting #15 (06.05.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2315)
     * [Meeting #16 (07.05.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2316)
-    * [Meeting #17 (09.05.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2317)
 
 * **CMPE 451**
   * [Meeting #2 (19.10.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-19.10.2021)

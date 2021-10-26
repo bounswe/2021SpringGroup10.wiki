@@ -180,8 +180,10 @@ Hi! My name is Enes Aydoğduoğlu. I am a junior computer engineering student at
 
 ---
 **Task:**
-
-
+* I attended classes, lab hours and group meetings
+* We reviewed and updated the [Requirements](https://github.com/bounswe/2021SpringGroup10/wiki/Requirements), [Class Diagram](https://github.com/bounswe/2021SpringGroup10/wiki/Class-Diagram), [Use Case Diagram](https://github.com/bounswe/2021SpringGroup10/wiki/use-case-diagram) 
+* I reviewed the sequence diagrams, it was my task to update the "Search(Community,User,Post)" Sequence Diagram (there was no need for update). 
+* We distributed the tasks for the implementation works. I'm on the Android team.
 
 ---
 **Issues:**

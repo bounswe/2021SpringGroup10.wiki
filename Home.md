@@ -15,6 +15,8 @@
 
 ## Meeting Notes
 <details>
+  <summary>CMPE 352</summary>
+<details>
   <summary>Week 1</summary>
 
   * [Meeting 1.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%231)
@@ -55,11 +57,24 @@
   * [Meeting 6.3](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2314)
 </details>
 
-<details>
-  <summary>Week 7</summary>
+  <details>
+    <summary>Week 7</summary>
 
-  * [Meeting 7.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2315)
-  * [Meeting 7.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2316)
+    * [Meeting 7.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2315)
+    * [Meeting 7.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2316)
+  </details>
+</details>
+
+<details>
+  <summary>CMPE 451</summary>
+
+<details>
+    <summary>Week 1</summary>
+
+    * [Meeting 1.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-19.10.2021)
+    * [Meeting 1.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-24.10.2021)
+  </details>
+
 </details>
 
 ## Communication Plan

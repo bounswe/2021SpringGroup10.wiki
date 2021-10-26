@@ -35,14 +35,15 @@
 ## **Action Items**
 | Person     | Task        | Due Date |
 | -------- | -------------- | -------------- |
-| Gülşah Çilingiroğlu | Revision of Create Community sequence diagram on Wiki| 26.10.2021 |
-| Onur Sefa Özçıbık | Revision of Create a Post According to a Post Type sequence diagram on Wiki| 26.10.2021 |
-| Onur Sefa Özçıbık | Revision of Interact with a Post sequence diagram on Wiki| 26.10.2021 |
-| Berkay Demirtaş | Revision of Send Message sequence diagram on Wiki| 26.10.2021 |
-| Gökberk Yılmaz | Revision of Block Member From Community sequence diagram on Wiki| 26.10.2021 |
-| Ekin Güngör | Revision of Comment on a Post sequence diagram on Wiki| 26.10.2021 |
-| Ekrem Gezgen | Revision of Block Member From Community sequence diagram on Wiki | 26.10.2021 |
-| Safa Burak Altunel | Revision of Create Post Type sequence diagram on Wiki | 26.10.2021 |
+| Gülşah Çilingiroğlu | Revision of Create Community sequence diagram on Wiki| 25.10.2021 |
+| Onur Sefa Özçıbık | Revision of Create a Post According to a Post Type sequence diagram on Wiki| 25.10.2021 |
+| Onur Sefa Özçıbık | Revision of Interact with a Post sequence diagram on Wiki| 25.10.2021 |
+| Berkay Demirtaş | Revision of Send Message sequence diagram on Wiki| 25.10.2021 |
+| Gökberk Yılmaz | Revision of Block Member From Community sequence diagram on Wiki| 25.10.2021 |
+| Ekin Güngör | Revision of Comment on a Post sequence diagram on Wiki| 25.10.2021 |
+| Ekrem Gezgen | Revision of Block Member From Community sequence diagram on Wiki | 25.10.2021 |
+| Safa Burak Altunel | Revision of Create Post Type sequence diagram on Wiki | 25.10.2021 |
 | Safa Burak Altunel | Updating project plan on GitHub| 26.10.2021 |
 | Taha Kalkanlı | Updating class diagram with the updated version on Wiki| 26.10.2021 |
+| Taha Kalkanlı | Review of all updated sequence diagrams based on class diagram on Wiki| 26.10.2021 |
 

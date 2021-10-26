@@ -69,11 +69,11 @@
   <summary>CMPE 451</summary>
 
 <details>
-    <summary>Week 1</summary>
+  <summary>Week 1</summary>
 
-    * [Meeting 1.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-19.10.2021)
-    * [Meeting 1.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-24.10.2021)
-  </details>
+  * [Meeting 1.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-19.10.2021)
+  * [Meeting 1.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-24.10.2021)
+</details>
 
 </details>
 

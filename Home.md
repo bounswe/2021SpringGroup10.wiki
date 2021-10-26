@@ -57,12 +57,12 @@
   * [Meeting 6.3](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2314)
 </details>
 
-  <details>
-    <summary>Week 7</summary>
+<details>
+  <summary>Week 7</summary>
 
-    * [Meeting 7.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2315)
-    * [Meeting 7.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2316)
-  </details>
+  * [Meeting 7.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2315)
+  * [Meeting 7.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%2316)
+</details>
 </details>
 
 <details>

@@ -16,6 +16,8 @@
      * [1.2.5. Searching/Filtering](#125-searching-filtering)
      * [1.2.6. Home Page](#126-home-page)
      * [1.2.7. Registered User](#127-registered-user)
+     * [1.2.8. Tagging](#128-tagging)
+
  * [2. Non-Functional Requirements](#2-non-functional-requirements)
    * [2.1. Security](#21-security)
    * [2.2. Performance](#22-performance)
@@ -146,6 +148,9 @@
 ### <a name="127-registered-user"></a> 1.2.7. Registered User
 * **1.2.7.1.** Registered users' **profile page** should have default profile picture and empty biography when a user have signed up.
 
+## <a name="128-tagging"></a> 1.2.8. Tagging
+* **1.2.8.1** The semantics tagging shall be supported by wikidata.org
+
 # <a name="2-non-functional-requirements"></a> 2. Non-Functional Requirements  
 ## <a name="21-security"></a> 2.1. Security
 * **2.1.1** User passwords shall be encrypted or hashed
@@ -165,7 +170,6 @@ The product shall work as both:
 
 ### <a name="24-standarts"></a> 2.4. Standarts
 * **2.4.1.** The system shall use the W3C activity stream standard 2.0 to implement subscriptions and notifications
-* **2.4.2.** The semantics tagging shall be supported by wikidata.org
 
 ### <a name="25-privacy"></a> 2.5. Privacy
 * **2.5.1.** User data shall be protected with compliance to KVKK

@@ -39,7 +39,6 @@
 * **CMPE 451**
   * __Week 1__
     * [Meeting #2 (19.10.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-19.10.2021)
-  * __Week 2__
     * [Meeting #3 (24.10.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-24.10.2021)
 ## 📚  **Researchs** 
 * [Favorite Github Repositories](https://github.com/bounswe/2021SpringGroup10/wiki/GitHub-Repositories)

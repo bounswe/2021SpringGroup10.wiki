@@ -148,7 +148,7 @@
 ### <a name="127-registered-user"></a> 1.2.7. Registered User
 * **1.2.7.1.** Registered users' **profile page** should have default profile picture and empty biography when a user have signed up.
 
-## <a name="128-tagging"></a> 1.2.8. Tagging
+### <a name="128-tagging"></a> 1.2.8. Tagging
 * **1.2.8.1** The semantics tagging shall be supported by wikidata.org
 
 # <a name="2-non-functional-requirements"></a> 2. Non-Functional Requirements  

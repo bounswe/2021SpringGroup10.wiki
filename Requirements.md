@@ -162,9 +162,8 @@
 * **2.2.3.** 4 seconds shall be the maximum response time
 
 ### <a name="23-availability"></a> 2.3. Availability
-The product shall work as both:
-* Web application
-* Android app
+* **2.3.1.** The product shall work as Web application in Google Chrome
+* **2.3.2.** The product shall work as Android application in Android version 10 and later versions.
 * **2.3.3.** The system should be available 95% of the time.
 * **2.3.4.** In the case of failure, the system should recover in at most 2 hours.
 

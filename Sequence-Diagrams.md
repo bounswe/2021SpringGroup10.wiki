@@ -14,4 +14,4 @@
 # Interact with a Post
 ![updated_participate](https://user-images.githubusercontent.com/12373950/138768832-163817c2-0646-4b4b-98c9-78051749cc50.png)
 # Create Community
-![CreateCommunityDiagram](https://user-images.githubusercontent.com/56203332/116752419-39262f80-aa0e-11eb-8079-9527f6d0da8d.png)
+![CreateCommunityDiagram](https://user-images.githubusercontent.com/56203332/138842105-4016f334-9f1f-492c-b878-989259e76f9f.jpeg)

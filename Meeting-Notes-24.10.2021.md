@@ -44,6 +44,6 @@
 | Ekrem Gezgen | Revision of Block Member From Community sequence diagram on Wiki | 25.10.2021 |
 | Safa Burak Altunel | Revision of Create Post Type sequence diagram on Wiki | 25.10.2021 |
 | Safa Burak Altunel | Updating project plan on GitHub| 26.10.2021 |
-| Taha Kalkanlı | Updating class diagram with the updated version on Wiki| 26.10.2021 |
+| Taha Kalkanlı | Uploading final version of class diagram on Wiki| 26.10.2021 |
 | Taha Kalkanlı | Review of all updated sequence diagrams based on class diagram on Wiki| 26.10.2021 |
 

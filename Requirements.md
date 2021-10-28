@@ -65,10 +65,12 @@
 ### <a name="111-sign-up"></a> 1.1.1. Sign Up  
 * **1.1.1.1.** Users shall be able to start the sign up process by providing an user-name, e-mail and password in the sign up page. 
 * **1.1.1.2.** The user shall provide unique user-name and e-mail in the sign up process. [NON FUNCTIONAL]
+* **1.1.1.3.** Users shall be able to sign up using their google and facebook accounts.
 
 ### <a name="112-sign-in"></a> 1.1.2. Sign In  
 * **1.1.2.1.** Registered users shall be able to sign in via username/password or e-mail/password in the sign in page.
 * **1.1.2.2.** Registered users who signed in shall be able to sign out successfully when log out button clicked by registered user.
+* **1.1.2.3.** Registered sers shall be able to sign in using their google and facebook accounts.
 
 ### <a name="113-guest-users"></a> 1.1.3. Guest Users  
 * **1.1.3.1.** Guest users shall be able to search for communities and profiles.

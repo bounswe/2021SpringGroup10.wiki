@@ -2,6 +2,8 @@
 
 
 ## **Information** 
+**Date:** 26.11.2021  
+**Time:** 20:00  
 **Location:** Discord
 
 ## **Participants**

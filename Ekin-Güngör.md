@@ -13,8 +13,6 @@ Hi, I'm Ekin. I am a junior Computer Engineering and Mathematics Double Major st
 
 ## :factory_worker: Weekly Efforts
 
-<details> Old Effort s</summary>
-
 <details><summary>March - 2021</summary>
 
 [Weekly Effort - Week 1](https://github.com/bounswe/2021SpringGroup10/wiki/Weekly-Effort---Week-1)

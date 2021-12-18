@@ -4,7 +4,7 @@ Hi, I'm Gökberk. I am a junior computer engineering student at [Bogazici Univer
 * An here is my [linkedin profile](https://www.linkedin.com/in/g%C3%B6kberk-y%C4%B1lmaz/)
 
 
-### WEEKLY EFFORTS
+### WEEKLY EFFORTS CmpE352
 
 <details>
 <summary>Weeks 2&3</summary>

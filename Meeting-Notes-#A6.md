@@ -4,6 +4,7 @@
 ## **Information** 
 **Date:** 13.12.2021  
 **Time:** 19:00 
+
 **Location:** Discord
 
 ## **Participants**

@@ -75,17 +75,6 @@
   * [Meeting 1.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-24.10.2021)
 </details>
 
-<details>
-  <summary>Android Meeting Notes</summary>
-  * [Meeting 1.1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%23A1)
-  * [Meeting 1.2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%23A2)  
-  * [Meeting 1.3](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%23A3)  
-  * [Meeting 1.4](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%23A4)  
-  * [Meeting 1.5](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%23A5)  
-  * [Meeting 1.6](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%23A6)
-
-</details>
-
 </details>
 
 ## Communication Plan

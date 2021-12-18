@@ -42,22 +42,31 @@ Hi, I'm Ekin. I am a junior Computer Engineering and Mathematics Double Major st
 
 <details>
 <summary> Week 15.11.2021</summary>
-
+- Attended to first customer meeting.
+- Attended to backend meeting to how to start to future work.
+- Elaborated on the class diagram to how to further implement the necessary classes.
+- We have divided the labour within the backend.
 </details>
-
 <details>
 <summary> Week 22.11.2021</summary>
-
+- Had quick meetings with backend team.
+- Worked on the Class fields.
+- Worked on the Class PostTypes. 
 </details>
 
 <details>
 <summary> Week 29.11.2021</summary>
-
+- Had quick meetings with backend team.
+- Worked on the Class PostType.
+- Worked on the Class Post.
 </details>
 
 <details>
 <summary> Week 06.12.2021</summary>
-
+- Presented our project in the second customer meeting.
+- Created the requirements part of the second milestone.
+- Worked on the Class Post.
+- Debugged and tested endpoints and Classes.
 </details>
   
 

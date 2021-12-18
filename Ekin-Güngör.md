@@ -38,6 +38,7 @@ Hi, I'm Ekin. I am a junior Computer Engineering and Mathematics Double Major st
 
 </details>
 
+</details>
 
 <details>
 <summary> Week 15.11.2021</summary>

@@ -83,3 +83,56 @@ I spent 15 hours on these tasks this week!
   Team meetings, meeting with Suzan Hoca, Use case-Class-Sequence diagrams preparation.
 
 </details>
+
+
+### Weekly Efforts CmpE451
+#### 16.11.2021-21.11.2021
+
+Working on fixing Cors policy error with Onur from backend [issue](https://github.com/bounswe/2021SpringGroup10/issues/162)
+
+Implementing API Call [PR](https://github.com/bounswe/2021SpringGroup10/pull/163)
+
+Finding a bug [issue](https://github.com/bounswe/2021SpringGroup10/issues/162)
+
+#### 22.11.2021-28.11.2021
+
+Attending lab session
+
+Searching how to keep session info in react
+
+session info [issue](https://github.com/bounswe/2021SpringGroup10/issues/159)
+
+Studying react
+
+Detecting scroll [bug](https://github.com/bounswe/2021SpringGroup10/issues/164)
+
+Reviewing scroll bug [PR](https://github.com/bounswe/2021SpringGroup10/pull/177)
+
+#### 29.11.2021-05.12.2021
+Attending lab session
+
+Meeting with Taha, discussing what should be done next
+
+Studying react
+
+Opening a post type creation page [issue]( https://github.com/bounswe/2021SpringGroup10/issues/165) 
+
+Implementing post type creation [PR](https://github.com/bounswe/2021SpringGroup10/pull/167)
+
+#### 06.12.2021-15.12.2021
+
+Attending lab session
+
+Meetings with Taha
+
+Opened Post [issue](https://github.com/bounswe/2021SpringGroup10/issues/193)
+
+Implementing [Post PR](https://github.com/bounswe/2021SpringGroup10/pull/198)
+
+Opened Community Page [issue](https://github.com/bounswe/2021SpringGroup10/issues/176)
+
+Implementing Community Page [PR](https://github.com/bounswe/2021SpringGroup10/pull/191)
+
+Reviewing Create Post [PR](https://github.com/bounswe/2021SpringGroup10/pull/187)
+
+Adding links to new implemented pages [PR](https://github.com/bounswe/2021SpringGroup10/pull/199)

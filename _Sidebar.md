@@ -40,6 +40,8 @@
   * __Week 1__
     * [Meeting #2 (19.10.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-19.10.2021)
     * [Meeting #3 (24.10.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-24.10.2021)
+  * __Week ?__
+    * [Meeting #4 (21.12.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-21.12.2021)
 * **Android**
  * [Meeting #1](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%23A1)
  * [Meeting #2](https://github.com/bounswe/2021SpringGroup10/wiki/Meeting-Notes-%23A2)

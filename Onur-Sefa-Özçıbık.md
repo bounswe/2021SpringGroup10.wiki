@@ -9,7 +9,10 @@ Istanbul is a beautiful place. Camping and riding a bike with friends makes it a
 ### Contact
 You can contact me via [email](mailto:onursefa_ozcibik@hotmail.com?subject=[Github]).
 
-# Weekly Efforts
+## Weekly Efforts
+
+<details>
+  <summary>CMPE 352</summary>
 <details>
   <summary>Week 1</summary>
 
@@ -141,3 +144,8 @@ We took a lot of meetings as a team. If I am not wrong, we gathered 6 times and 
 Documentation and meetings was the main part of the work. Every subtopic included documentation and we inserted them in to our github repository. We hold meetings for almost every documentation phase and for every decision about the relation between the subtopics. Meeting with our instructor was also another work we had done. 
 
 </details>
+</details>
+
+### CMPE 451
+
+* [Week 12](https://github.com/bounswe/2021SpringGroup10/wiki/Week-12-Onur-Sefa-Ozcibik)

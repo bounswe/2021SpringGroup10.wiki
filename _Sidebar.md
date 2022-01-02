@@ -52,6 +52,7 @@
 
 * **Backend**
  * [Meeting (20.12.2021)](https://github.com/bounswe/2021SpringGroup10/wiki/Backend-Meeting-2021-12-20)
+ * [Meeting (02.01.2022)](https://github.com/bounswe/2021SpringGroup10/wiki/Backend-Meeting-2022-01-02)
 ## 📚  **Researchs** 
 * [Favorite Github Repositories](https://github.com/bounswe/2021SpringGroup10/wiki/GitHub-Repositories)
 * [Git Study Resources](https://github.com/bounswe/2021SpringGroup10/wiki/Git-Study)

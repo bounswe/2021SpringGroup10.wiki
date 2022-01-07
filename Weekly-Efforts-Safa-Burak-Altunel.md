@@ -45,3 +45,4 @@
   * Wrote system manual for web app in group report
   * Created README file that contains detailed instructions on how to deploy and configure
 our web application with the database dump
+  * Added comment on Gökberk's [issue](https://github.com/bounswe/2021SpringGroup10/issues/288)

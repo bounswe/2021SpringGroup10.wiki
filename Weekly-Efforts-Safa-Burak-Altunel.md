@@ -18,3 +18,25 @@
   * Opened [this](https://github.com/bounswe/2021SpringGroup10/issues/170) issue for communit creation process
   * Opened [this](https://github.com/bounswe/2021SpringGroup10/issues/171) issue for adding bottom navigation bar
   * Opened [this](https://github.com/bounswe/2021SpringGroup10/issues/172) issue for creating community post type
+
+**14/12/2021 - 21/12/2021**
+  * Connected login page to the backend
+  * Connected signup page to the backend
+  * Created profile info page
+  * Profile info page could not talk to the backend so I opened an [issue](https://github.com/bounswe/2021SpringGroup10/issues/249) for this. 
+
+**21/12/2021 - 28/12/2021**
+  * Started working on Profile Page
+
+**28/12/2021 - 04/01/2022**
+  * Finished creating profile page.
+  * Opened [PR](https://github.com/bounswe/2021SpringGroup10/pull/266) for profile page.
+  * Started working on Community Home Page
+  * Finished community home page.
+  * Started working on search functionality.
+  * Created a search page where users can filter search results by profiles or by communities.
+  * Started working on advanced search.
+  * Created advanced search page based on the backend API.
+  * Opened issues for [login-signup page](https://github.com/bounswe/2021SpringGroup10/issues/205), [community page](https://github.com/bounswe/2021SpringGroup10/issues/303), [search page](https://github.com/bounswe/2021SpringGroup10/issues/304) and [advanced search page](https://github.com/bounswe/2021SpringGroup10/issues/305)
+  * Opened [PR](https://github.com/bounswe/2021SpringGroup10/pull/289) for these functionalities. I opened just 1 PR for these three functionalities because they were closely related and in order to use one functionality, all three of them should be finished.
+  * Merged all the functionalities into one branch for frontend and opened [PR](https://github.com/bounswe/2021SpringGroup10/pull/290) for this branch.

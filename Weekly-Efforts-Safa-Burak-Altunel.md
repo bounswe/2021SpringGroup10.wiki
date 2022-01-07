@@ -39,6 +39,7 @@
   * Created advanced search page based on the backend API.
   * Opened issues for [login-signup page](https://github.com/bounswe/2021SpringGroup10/issues/205), [community page](https://github.com/bounswe/2021SpringGroup10/issues/303), [search page](https://github.com/bounswe/2021SpringGroup10/issues/304) and [advanced search page](https://github.com/bounswe/2021SpringGroup10/issues/305)
   * Opened [PR](https://github.com/bounswe/2021SpringGroup10/pull/289) for these functionalities. I opened just 1 PR for these three functionalities because they were closely related and in order to use one functionality, all three of them should be finished.
+  * Reviewed Taha's [pull request](https://github.com/bounswe/2021SpringGroup10/pull/284) and asked for changes. There were tiny mistake in the code and I mentioned that mistake and asked for change. [Here](https://github.com/bounswe/2021SpringGroup10/pull/284/files#r777933399) is the conversation
   * Merged all the functionalities into one branch for frontend and opened [PR](https://github.com/bounswe/2021SpringGroup10/pull/290) for this branch.
   * Created docker image for frontend
   * Wrote system manual for web app in group report

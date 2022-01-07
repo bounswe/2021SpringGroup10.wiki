@@ -42,3 +42,5 @@
   * Merged all the functionalities into one branch for frontend and opened [PR](https://github.com/bounswe/2021SpringGroup10/pull/290) for this branch.
   * Created docker image for frontend
   * Wrote system manual for web app in group report
+  * Created README file that contains detailed instructions on how to deploy and configure
+our web application with the database dump

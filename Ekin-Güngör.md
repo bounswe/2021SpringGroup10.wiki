@@ -68,5 +68,33 @@ Hi, I'm Ekin. I am a junior Computer Engineering and Mathematics Double Major st
 - Worked on the Class Post.
 - Debugged and tested endpoints and Classes.
 </details>
+
+
+<details>
+<summary> Week 13.12.2021</summary>
+- Attended to backend meeting to how to start to future work.
+- Elaborated on the class diagram to how to further implement the necessary classes.
+- I am assigned to implement the whole Post functionalities, namely: `Post`, `PostType` and `PostFields` classes.
+</details>
+<details>
+<summary> Week 20.12.2021</summary>
+- Had several meetings with backend team throughout the week.
+- Implemented `PostType` class.
+</details>
+
+<details>
+<summary> Week 27.12.2021</summary>
+- Had several meetings with backend team throughout the week.
+- Implemented `Post` class.
+- Implemented `Participation` and `Poll` classes.
+</details>
+
+<details>
+<summary> Week 03.01.2022</summary>
+- Had several meetings with backend team throughout the week.
+- Implemented `Post` class.
+- Debugged and tested endpoints and Classes.
+- Implemented the unit tests for all Post related functionalities.
+</details>
   
 

@@ -156,18 +156,23 @@ Demanding an endpoint [issue](https://github.com/bounswe/2021SpringGroup10/issue
 
 Opening task related issues: [1](https://github.com/bounswe/2021SpringGroup10/issues/193), [2](https://github.com/bounswe/2021SpringGroup10/issues/205), [3](https://github.com/bounswe/2021SpringGroup10/issues/204), [5](https://github.com/bounswe/2021SpringGroup10/issues/234)
 
+[issue](https://github.com/bounswe/2021SpringGroup10/issues/206) opened for me
 
 #### 27.12.2021 - 04.01.2022
 
 Working on post and feed issues: [1](https://github.com/bounswe/2021SpringGroup10/issues/288), [2](https://github.com/bounswe/2021SpringGroup10/issues/257), [3](https://github.com/bounswe/2021SpringGroup10/issues/254)
-
-Discussion implementation [issue](https://github.com/bounswe/2021SpringGroup10/issues/285)
+PRs: [1](https://github.com/bounswe/2021SpringGroup10/pull/280), [2](https://github.com/bounswe/2021SpringGroup10/pull/250)
+PRs I reviewed: [1](https://github.com/bounswe/2021SpringGroup10/pull/290), 
+Discussion implementation [issue](https://github.com/bounswe/2021SpringGroup10/issues/285) - [PR1](https://github.com/bounswe/2021SpringGroup10/pull/294), [PR2](https://github.com/bounswe/2021SpringGroup10/pull/287)
 
 Planning community page: [1](https://github.com/bounswe/2021SpringGroup10/issues/256), [2](https://github.com/bounswe/2021SpringGroup10/issues/257), [2](https://github.com/bounswe/2021SpringGroup10/issues/255)
+PRs I reviewed: [1](https://github.com/bounswe/2021SpringGroup10/pull/289), [2](https://github.com/bounswe/2021SpringGroup10/pull/284), [3](https://github.com/bounswe/2021SpringGroup10/pull/283)
 
 Detecting an API bug: [issue](https://github.com/bounswe/2021SpringGroup10/issues/253)
+PR from backend which I reviewed: [link](https://github.com/bounswe/2021SpringGroup10/pull/269), [link2](https://github.com/bounswe/2021SpringGroup10/pull/263)
 
 Detecting a frontend bug: [issue](https://github.com/bounswe/2021SpringGroup10/issues/272)
 
 Creating example data [issue](https://github.com/bounswe/2021SpringGroup10/issues/258)
 
+Testing backend PRs to validate if they work: [1](https://github.com/bounswe/2021SpringGroup10/pull/279), [2](https://github.com/bounswe/2021SpringGroup10/pull/269), [3](https://github.com/bounswe/2021SpringGroup10/pull/263), [4](https://github.com/bounswe/2021SpringGroup10/pull/269)

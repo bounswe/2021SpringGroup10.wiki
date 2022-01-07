@@ -136,3 +136,38 @@ Implementing Community Page [PR](https://github.com/bounswe/2021SpringGroup10/pu
 Reviewing Create Post [PR](https://github.com/bounswe/2021SpringGroup10/pull/187)
 
 Adding links to new implemented pages [PR](https://github.com/bounswe/2021SpringGroup10/pull/199)
+
+
+#### 15.12.21 - 26.12.21
+
+Meetings with Taha and Safa, Safa joins to frontend team.
+
+Getting Safa familiar with the codebase
+
+Dividing tasks
+
+Studying Axios, Maps API, ReactJS
+
+Studying API provided by backend
+
+Demanding change in an endpoint [issue](https://github.com/bounswe/2021SpringGroup10/issues/234)
+
+Demanding an endpoint [issue](https://github.com/bounswe/2021SpringGroup10/issues/233)
+
+Opening task related issues: [1](https://github.com/bounswe/2021SpringGroup10/issues/193), [2](https://github.com/bounswe/2021SpringGroup10/issues/205), [3](https://github.com/bounswe/2021SpringGroup10/issues/204), [5](https://github.com/bounswe/2021SpringGroup10/issues/234)
+
+
+#### 27.12.2021 - 04.01.2022
+
+Working on post and feed issues: [1](https://github.com/bounswe/2021SpringGroup10/issues/288), [2](https://github.com/bounswe/2021SpringGroup10/issues/257), [3](https://github.com/bounswe/2021SpringGroup10/issues/254)
+
+Discussion implementation [issue](https://github.com/bounswe/2021SpringGroup10/issues/285)
+
+Planning community page: [1](https://github.com/bounswe/2021SpringGroup10/issues/256), [2](https://github.com/bounswe/2021SpringGroup10/issues/257), [2](https://github.com/bounswe/2021SpringGroup10/issues/255)
+
+Detecting an API bug: [issue](https://github.com/bounswe/2021SpringGroup10/issues/253)
+
+Detecting a frontend bug: [issue](https://github.com/bounswe/2021SpringGroup10/issues/272)
+
+Creating example data [issue](https://github.com/bounswe/2021SpringGroup10/issues/258)
+

@@ -46,5 +46,5 @@
   * Created README file that contains detailed instructions on how to deploy and configure
 our web application with the database dump
   * Added comment on Gökberk's [issue](https://github.com/bounswe/2021SpringGroup10/issues/288)
-  * Opened [this](https://github.com/bounswe/2021SpringGroup10/issues/256) for a change in the backend. Basically what I want is I want to get post type names from the backend instead of post type ids.
+  * Opened [this](https://github.com/bounswe/2021SpringGroup10/issues/256) PR for a change in the backend. Basically what I want is I want to get post type names from the backend instead of post type ids.
   * Backend team made the necessary changes but it broke the system. So I opened another [issue](https://github.com/bounswe/2021SpringGroup10/issues/308) referencing this problem. They reverted the changes.

@@ -68,3 +68,6 @@
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup10/wiki/Sequence-Diagrams)
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup10/wiki/use-case-diagram)
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup10/wiki/Class-Diagram)
+
+## 🖇️ **Documentations**
+* [https://github.com/bounswe/2021SpringGroup10/wiki/API-Documentation](API Documentation)

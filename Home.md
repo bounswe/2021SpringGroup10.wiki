@@ -92,6 +92,6 @@ The main scenarios a user might experience specified [here](https://github.com/b
 
 ## Research Source
 [GitHub Repositories](https://github.com/bounswe/2021SpringGroup10/wiki/GitHub-Repositories)
-
-
+## Documentations
+[https://github.com/bounswe/2021SpringGroup10/wiki/API-Documentation](API Documentation)
 <img src="https://i.kym-cdn.com/photos/images/original/001/504/484/5cd.jpg" width="500">

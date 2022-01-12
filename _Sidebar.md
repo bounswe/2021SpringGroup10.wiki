@@ -70,4 +70,4 @@
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup10/wiki/Class-Diagram)
 
 ## 🖇️ **Documentations**
-* [API Documentation](https://github.com/bounswe/2021SpringGroup10/wiki/API-Documentationn)
+* [API Documentation](https://github.com/bounswe/2021SpringGroup10/wiki/API-Documentation)
